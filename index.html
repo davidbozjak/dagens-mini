@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Daily SE Mini Saturday, 2026-11-28</title>
+    <title>Daily SE Mini Sunday, 2026-11-29</title>
 
     <style>
     :root {
@@ -345,7 +345,7 @@
 </head>
 <body>
 
-<h2>Daily SE Mini Saturday, 2026-11-28</h2>
+<h2>Daily SE Mini Sunday, 2026-11-29</h2>
 
 <div id="grid"></div>
 
@@ -396,101 +396,76 @@ const isAdmin =
 // Crossword Data Structure
 // ------------------------------
     const crossword = {
-        	cols: 14, 
-	rows: 14, 
+        	cols: 12, 
+	rows: 12, 
 solution: [ 
-		[null, "1", null, "2", "3", "4", null, "5", "6", "7", "8", "9", "10", null, ],
-		["11", "l", "12", "v", "l", "c", "13", "v", "i", "r", "t", "u", "s", null, ],
-		["14", "i", "15", "ä", "n", "16", "n", "i", "17", "18", "a", "t", "e", null, ],
-		["19", "r", "e", "n", "20", "21", "i", "n", "a", "j", "c", "22", "g", null, ],
-		["23", "a", "f", "24", "a", "g", "o", "k", "u", "e", "o", "25", "26", null, ],
-		["27", "r", "o", "g", "u", "e", "28", "e", "t", "s", "s", "k", "v", null, ],
-		["29", "e", "30", "31", "32", "t", "e", "l", "o", "s", "33", "a", "i", null, ],
-		[null, "34", "s", "c", "b", "35", "v", "h", "l", "i", "n", "r", "n", null, ],
-		[null, "36", "h", "u", "n", "d", "37", "a", "i", "c", "e", "a", null, null, ],
-		[null, "38", "w", "r", "e", "x", "39", "k", "v", "a", "r", "k", "40", null, ],
-		[null, null, "41", "s", "p", "a", "d", "e", null, "42", "f", "a", "v", null, ],
-		[null, "43", "n", "o", "t", "i", "s", null, null, null, "44", "l", "a", null, ],
-		["45", "b", "e", "r", "u", "n", "a", null, null, null, null, "46", "s", null, ],
-		[null, null, null, null, null, null, null, null, null, null, null, null, null, null, ],
+		[null, null, "1", "2", null, null, "3", "4", null, null, null, null, ],
+		[null, "5", "p", "i", "6", "7", "e", "t", "8", null, null, null, ],
+		["9", "r", "o", "10", "t", "d", "11", "o", "a", null, null, null, ],
+		["12", "e", "k", "l", "ä", "i", "b", "t", "r", null, null, null, ],
+		["13", "c", "e", "a", "c", "k", "r", "o", "g", null, "14", null, ],
+		["15", "e", "m", "o", "k", "d", "ö", "r", "o", "16", "h", null, ],
+		["17", "p", "o", "s", "e", "i", "d", "o", "n", "18", "a", null, ],
+		["19", "t", "n", null, "20", "k", "r", null, "21", "f", "d", null, ],
+		[null, "22", "23", "24", "b", "25", "o", "26", "u", "t", "e", null, ],
+		["27", "i", "n", "g", "e", "n", "s", "t", "a", "n", "s", null, ],
+		["28", "n", "29", "h", "a", "i", "t", "i", null, null, null, null, ],
+		[null, null, null, null, null, null, null, null, null, null, null, null, ],
 	],
         horizontalClues: [
-{ number: 11, clue: "finns mitt i ölglas", answerLen: "1"}, 
-{ number: 12, clue: "spelar upp nästan allt", answerLen: "3"}, 
-{ number: 13, clue: "modets gudom", answerLen: "6"}, 
-{ number: 14, clue: "liten vokal med prick", answerLen: "1"}, 
-{ number: 15, clue: "Jämförelseord efter ”större”.", answerLen: "2"}, 
-{ number: 16, clue: "Styrka inom polisen som sats in vid gisslandrama, förkortning ", answerLen: "2"}, 
-{ number: 18, clue: "Engelskt verb i dåtid för att ha förtärt mat", answerLen: "3"}, 
-{ number: 19, clue: "samiskt dragdjur", answerLen: "3"}, 
-{ number: 21, clue: "Fem versaler i följden I, N, A, J, C – utan mellanrum.", answerLen: "5"}, 
-{ number: 22, clue: "Bokstaven mellan f och h", answerLen: "1"}, 
-{ number: 23, clue: "Internetfenomen som betonar något extremt", answerLen: "2"}, 
-{ number: 24, clue: "Följden bildas av alfabetets bokstäver med numren 1–7–15–11–21–5–15.", answerLen: "7"}, 
-{ number: 27, clue: "marvelhjälte som stjäl krafter", answerLen: "5"}, 
-{ number: 28, clue: "Kemisk etsning följd av Skatteverkets förkortning, skriv ihop.", answerLen: "6"}, 
-{ number: 29, clue: "vokalernas arbetshäst", answerLen: "1"}, 
-{ number: 32, clue: "grekiskt ord för mål", answerLen: "5"}, 
-{ number: 33, clue: "Kortform för artificiell intelligens.", answerLen: "2"}, 
-{ number: 34, clue: "Svensk myndighet som uppskattar siffrorna mest", answerLen: "3"}, 
-{ number: 35, clue: "Skriv bokstäverna så här: v – h – l – i – n – r – n.", answerLen: "7"}, 
-{ number: 36, clue: "människans bästa vän", answerLen: "4"}, 
-{ number: 37, clue: "Rumänska: här (dialektalt)", answerLen: "5"}, 
-{ number: 38, clue: "sci-fi krigare i Mass Effect", answerLen: "4"}, 
-{ number: 39, clue: "partikel i protoner", answerLen: "5"}, 
-{ number: 41, clue: "gräver jord", answerLen: "5"}, 
-{ number: 42, clue: "Förkortning för ”favorit” på engelska", answerLen: "3"}, 
-{ number: 43, clue: "kort text i tidning", answerLen: "5"}, 
-{ number: 44, clue: "Sångstavelse i skalan do, re, mi, fa, sol, …", answerLen: "2"}, 
-{ number: 45, clue: "flod i Narnia", answerLen: "6"}, 
-{ number: 46, clue: "slingrig bokstav", answerLen: "1"}, 
+{ number: 5, clue: "Matematikers favorit tal", answerLen: "2"}, 
+{ number: 7, clue: "Fransk motsvarighet till svenskans ”och”.", answerLen: "2"}, 
+{ number: 9, clue: "lugn och ____", answerLen: "2"}, 
+{ number: 10, clue: "Förkortning för teknisk dokumentation.", answerLen: "2"}, 
+{ number: 11, clue: "Skräna eller väsnas", answerLen: "2"}, 
+{ number: 12, clue: "Inte ett etablerat svenskt ord, utan åtta tecken som motsvarar alfabetplatserna 5, 11, 12, 28, 9, 2, 20 och 18.", answerLen: "8"}, 
+{ number: 13, clue: "Skriv ihop bokstäverna C, E, A, C, K, R, O och G, utan mellanrum.", answerLen: "8"}, 
+{ number: 15, clue: "Skriv ihop de tre delarna emo, k och döro utan mellanrum.", answerLen: "8"}, 
+{ number: 16, clue: "gömmer sig i hej", answerLen: "1"}, 
+{ number: 17, clue: "havens gud", answerLen: "8"}, 
+{ number: 18, clue: "Första bokstaven i alfabetet", answerLen: "1"}, 
+{ number: 19, clue: "Tunisien enligt ISO:s tvåbokstavskod", answerLen: "2"}, 
+{ number: 20, clue: "står efter shoppingrundan", answerLen: "2"}, 
+{ number: 21, clue: "någon som haft rollen tidigare", answerLen: "2"}, 
+{ number: 24, clue: "Första bokstaven i det svenska alfabetet efter A", answerLen: "1"}, 
+{ number: 25, clue: "dyker ofta upp mellan två namn", answerLen: "1"}, 
+{ number: 26, clue: "motsats till inne", answerLen: "3"}, 
+{ number: 27, clue: "På ingen plats", answerLen: "10"}, 
+{ number: 28, clue: "Bokstaven efter M i svenska alfabetet", answerLen: "1"}, 
+{ number: 29, clue: "land på Hispaniola", answerLen: "5"}, 
 ],  
 verticalClues: [
-{ number: 1, clue: "person med viss stil", answerLen: "6" }, 
-{ number: 2, clue: "person som hjälper dig flytta", answerLen: "3" }, 
-{ number: 3, clue: "Förkortning inom matematik för logaritm med bas e", answerLen: "2" }, 
-{ number: 4, clue: "gillar engelska ord", answerLen: "1" }, 
-{ number: 5, clue: "kontrollerar vinklar", answerLen: "10" }, 
-{ number: 6, clue: "ser ut som ett utrop med prick", answerLen: "1" }, 
-{ number: 7, clue: "bokstav som många skorr", answerLen: "1" }, 
-{ number: 8, clue: "fredagsmys med egen högtidsdag", answerLen: "5" }, 
-{ number: 9, clue: "motsats till in", answerLen: "2" }, 
-{ number: 10, clue: "motsats till snabb", answerLen: "3" }, 
-{ number: 13, clue: "antal rutor i ett tre-gånger-tre rutnät", answerLen: "3" }, 
-{ number: 15, clue: "Förkortning bildad av efternamnen Edgren, Faxén och Odhner", answerLen: "3" }, 
-{ number: 17, clue: "bilsäkerhetsföretag", answerLen: "7" }, 
-{ number: 18, clue: "sci-fi Bene Gesserit i Dune", answerLen: "7" }, 
-{ number: 20, clue: "Kemiskt tecken för guld", answerLen: "2" }, 
-{ number: 21, clue: "djur med horn", answerLen: "3" }, 
-{ number: 24, clue: "Bokstaven efter f", answerLen: "1" }, 
-{ number: 25, clue: "katt med penslar på öronen", answerLen: "7" }, 
-{ number: 26, clue: "dryck av druvor", answerLen: "3" }, 
-{ number: 28, clue: "när något kanske händer", answerLen: "2" }, 
-{ number: 30, clue: "Bokstäverna efter R, G och V i alfabetet, i den ordningen.", answerLen: "3" }, 
-{ number: 31, clue: "ai-assisterad kodredigerare", answerLen: "6" }, 
-{ number: 32, clue: "Ta första bokstaven i «båt, näsa, eld, penna, träd, unge» och skriv dem utan mellanrum.", answerLen: "6" }, 
-{ number: 33, clue: "när favoritsaken blir sämre", answerLen: "4" }, 
-{ number: 35, clue: "Gemen bokstav efter c, gångertecken och franskt departement – ihopskrivna.", answerLen: "5" }, 
-{ number: 39, clue: "Förkortning av Digital Services Act (engelska)", answerLen: "3" }, 
-{ number: 40, clue: "för blommor", answerLen: "3" }, 
-{ number: 41, clue: "Ädelgasens symbol i periodiska systemet, med atomnummer 10", answerLen: "2" }, 
-{ number: 43, clue: "kommer efter a", answerLen: "1" }, 
+{ number: 1, clue: "orsaken till många förlorade raster", answerLen: "7" }, 
+{ number: 2, clue: "liten vokal med prick", answerLen: "1" }, 
+{ number: 3, clue: "vokalernas arbetshäst", answerLen: "1" }, 
+{ number: 4, clue: "stor granne som väntar vid busshållplatsen", answerLen: "6" }, 
+{ number: 5, clue: "inte bara medicin", answerLen: "6" }, 
+{ number: 6, clue: "värmer på natten", answerLen: "5" }, 
+{ number: 7, clue: "mycket liten afrikansk antilop", answerLen: "6" }, 
+{ number: 8, clue: "skyddsgas vid svetsning", answerLen: "5" }, 
+{ number: 10, clue: "land i Sydostasien", answerLen: "4" }, 
+{ number: 11, clue: "rostar bröd", answerLen: "8" }, 
+{ number: 14, clue: "underjordens gud", answerLen: "5" }, 
+{ number: 18, clue: "Förkortning för Försvarets telenät", answerLen: "3" }, 
+{ number: 20, clue: "fransk favorit till kött", answerLen: "3" }, 
+{ number: 21, clue: "Ukrainas landsdomän på internet", answerLen: "2" }, 
+{ number: 22, clue: "motsats till ut", answerLen: "2" }, 
+{ number: 23, clue: "Kemisk symbol för kväve", answerLen: "1" }, 
+{ number: 24, clue: "Tvåbokstavskod för Ghana i ISO-systemet", answerLen: "2" }, 
+{ number: 25, clue: "Andraperson plural i vardagligt tal", answerLen: "2" }, 
+{ number: 26, clue: "Kemisk symbol för grundämnet med atomnummer 22", answerLen: "2" }, 
 ],
         ai_gen_clues: [
-{ key: "än", clue: "Jämförelseord efter ”större”.", confidence: "98" }, 
-{ key: "efo", clue: "Förkortning bildad av efternamnen Edgren, Faxén och Odhner", confidence: "98" }, 
-{ key: "shw", clue: "Bokstäverna efter R, G och V i alfabetet, i den ordningen.", confidence: "92" }, 
-{ key: "ne", clue: "Ädelgasens symbol i periodiska systemet, med atomnummer 10", confidence: "99" }, 
-{ key: "agokueo", clue: "Följden bildas av alfabetets bokstäver med numren 1–7–15–11–21–5–15.", confidence: "98" }, 
-{ key: "bneptu", clue: "Ta första bokstaven i «båt, näsa, eld, penna, träd, unge» och skriv dem utan mellanrum.", confidence: "98" }, 
-{ key: "inajc", clue: "Fem versaler i följden I, N, A, J, C – utan mellanrum.", confidence: "99" }, 
-{ key: "vhlinrn", clue: "Skriv bokstäverna så här: v – h – l – i – n – r – n.", confidence: "98" }, 
-{ key: "dxain", clue: "Gemen bokstav efter c, gångertecken och franskt departement – ihopskrivna.", confidence: "63" }, 
-{ key: "etsskv", clue: "Kemisk etsning följd av Skatteverkets förkortning, skriv ihop.", confidence: "96" }, 
-{ key: "aicea", clue: "Rumänska: här (dialektalt)", confidence: "91" }, 
-{ key: "dsa", clue: "Förkortning av Digital Services Act (engelska)", confidence: "97" }, 
-{ key: "fav", clue: "Förkortning för ”favorit” på engelska", confidence: "96" }, 
-{ key: "g", clue: "Bokstaven mellan f och h", confidence: "99" }, 
+{ key: "ekläibtr", clue: "Inte ett etablerat svenskt ord, utan åtta tecken som motsvarar alfabetplatserna 5, 11, 12, 28, 9, 2, 20 och 18.", confidence: "96" }, 
+{ key: "ceackrog", clue: "Skriv ihop bokstäverna C, E, A, C, K, R, O och G, utan mellanrum.", confidence: "99" }, 
+{ key: "emokdöro", clue: "Skriv ihop de tre delarna emo, k och döro utan mellanrum.", confidence: "95" }, 
+{ key: "tn", clue: "Tunisien enligt ISO:s tvåbokstavskod", confidence: "96" }, 
+{ key: "td", clue: "Förkortning för teknisk dokumentation.", confidence: "95" }, 
+{ key: "gh", clue: "Tvåbokstavskod för Ghana i ISO-systemet", confidence: "98" }, 
+{ key: "oa", clue: "Skräna eller väsnas", confidence: "78" }, 
+{ key: "ti", clue: "Kemisk symbol för grundämnet med atomnummer 22", confidence: "96" }, 
+{ key: "ua", clue: "Ukrainas landsdomän på internet", confidence: "97" }, 
+{ key: "ftn", clue: "Förkortning för Försvarets telenät", confidence: "98" }, 
 ]
     };
 
@@ -500,7 +475,7 @@ verticalClues: [
 // Build the grid
 // ------------------------------
 const grid = document.getElementById("grid");
-grid.style.setProperty("--cols", 14);
+grid.style.setProperty("--cols", 12);
 
 for (let r = 0; r < crossword.rows; r++) {
     for (let c = 0; c < crossword.cols; c++) {
@@ -671,7 +646,7 @@ document.getElementById("validateBtn").addEventListener("click", () => {
         //todo: add some kind of celebration?
 
         const storage = loadStorageSet();
-        storage.add("2026-11-28");
+        storage.add("2026-11-29");
         saveStorageSet(storage);
     }
 });
