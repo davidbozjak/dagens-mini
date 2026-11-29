@@ -361,3 +361,8 @@ oa
 ti
 ua
 ftn
+aop
+poc
+onk
+lu
+ls

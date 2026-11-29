@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Daily SE Mini Sunday, 2026-11-29</title>
+    <title>Daily SE Mini Monday, 2026-11-30</title>
 
     <style>
     :root {
@@ -345,7 +345,7 @@
 </head>
 <body>
 
-<h2>Daily SE Mini Sunday, 2026-11-29</h2>
+<h2>Daily SE Mini Monday, 2026-11-30</h2>
 
 <div id="grid"></div>
 
@@ -396,76 +396,40 @@ const isAdmin =
 // Crossword Data Structure
 // ------------------------------
     const crossword = {
-        	cols: 12, 
-	rows: 12, 
+        	cols: 8, 
+	rows: 8, 
 solution: [ 
-		[null, null, "1", "2", null, null, "3", "4", null, null, null, null, ],
-		[null, "5", "p", "i", "6", "7", "e", "t", "8", null, null, null, ],
-		["9", "r", "o", "10", "t", "d", "11", "o", "a", null, null, null, ],
-		["12", "e", "k", "l", "ä", "i", "b", "t", "r", null, null, null, ],
-		["13", "c", "e", "a", "c", "k", "r", "o", "g", null, "14", null, ],
-		["15", "e", "m", "o", "k", "d", "ö", "r", "o", "16", "h", null, ],
-		["17", "p", "o", "s", "e", "i", "d", "o", "n", "18", "a", null, ],
-		["19", "t", "n", null, "20", "k", "r", null, "21", "f", "d", null, ],
-		[null, "22", "23", "24", "b", "25", "o", "26", "u", "t", "e", null, ],
-		["27", "i", "n", "g", "e", "n", "s", "t", "a", "n", "s", null, ],
-		["28", "n", "29", "h", "a", "i", "t", "i", null, null, null, null, ],
-		[null, null, null, null, null, null, null, null, null, null, null, null, ],
+		[null, "1", "2", "3", null, null, null, null, ],
+		[null, "a", "o", "p", "4", null, "5", null, ],
+		["6", "s", "o", "j", "a", "7", "c", null, ],
+		[null, "8", "l", "u", "f", "f", "y", null, ],
+		[null, "p", "o", "c", "9", "u", "r", null, ],
+		[null, "o", "n", "k", null, "l", "u", null, ],
+		["10", "e", "g", null, null, "l", "s", null, ],
+		[null, null, null, null, null, null, null, null, ],
 	],
         horizontalClues: [
-{ number: 5, clue: "Matematikers favorit tal", answerLen: "2"}, 
-{ number: 7, clue: "Fransk motsvarighet till svenskans ”och”.", answerLen: "2"}, 
-{ number: 9, clue: "lugn och ____", answerLen: "2"}, 
-{ number: 10, clue: "Förkortning för teknisk dokumentation.", answerLen: "2"}, 
-{ number: 11, clue: "Skräna eller väsnas", answerLen: "2"}, 
-{ number: 12, clue: "Inte ett etablerat svenskt ord, utan åtta tecken som motsvarar alfabetplatserna 5, 11, 12, 28, 9, 2, 20 och 18.", answerLen: "8"}, 
-{ number: 13, clue: "Skriv ihop bokstäverna C, E, A, C, K, R, O och G, utan mellanrum.", answerLen: "8"}, 
-{ number: 15, clue: "Skriv ihop de tre delarna emo, k och döro utan mellanrum.", answerLen: "8"}, 
-{ number: 16, clue: "gömmer sig i hej", answerLen: "1"}, 
-{ number: 17, clue: "havens gud", answerLen: "8"}, 
-{ number: 18, clue: "Första bokstaven i alfabetet", answerLen: "1"}, 
-{ number: 19, clue: "Tunisien enligt ISO:s tvåbokstavskod", answerLen: "2"}, 
-{ number: 20, clue: "står efter shoppingrundan", answerLen: "2"}, 
-{ number: 21, clue: "någon som haft rollen tidigare", answerLen: "2"}, 
-{ number: 24, clue: "Första bokstaven i det svenska alfabetet efter A", answerLen: "1"}, 
-{ number: 25, clue: "dyker ofta upp mellan två namn", answerLen: "1"}, 
-{ number: 26, clue: "motsats till inne", answerLen: "3"}, 
-{ number: 27, clue: "På ingen plats", answerLen: "10"}, 
-{ number: 28, clue: "Bokstaven efter M i svenska alfabetet", answerLen: "1"}, 
-{ number: 29, clue: "land på Hispaniola", answerLen: "5"}, 
+{ number: 6, clue: "asiens vanligaste bordssås", answerLen: "4"}, 
+{ number: 7, clue: "vanlig i engelsk stavning", answerLen: "1"}, 
+{ number: 8, clue: "pirat av gummi", answerLen: "5"}, 
+{ number: 9, clue: "kan tiden", answerLen: "2"}, 
+{ number: 10, clue: "Engelsk förkortning för ”for example”, skriven utan punkter.", answerLen: "2"}, 
 ],  
 verticalClues: [
-{ number: 1, clue: "orsaken till många förlorade raster", answerLen: "7" }, 
-{ number: 2, clue: "liten vokal med prick", answerLen: "1" }, 
-{ number: 3, clue: "vokalernas arbetshäst", answerLen: "1" }, 
-{ number: 4, clue: "stor granne som väntar vid busshållplatsen", answerLen: "6" }, 
-{ number: 5, clue: "inte bara medicin", answerLen: "6" }, 
-{ number: 6, clue: "värmer på natten", answerLen: "5" }, 
-{ number: 7, clue: "mycket liten afrikansk antilop", answerLen: "6" }, 
-{ number: 8, clue: "skyddsgas vid svetsning", answerLen: "5" }, 
-{ number: 10, clue: "land i Sydostasien", answerLen: "4" }, 
-{ number: 11, clue: "rostar bröd", answerLen: "8" }, 
-{ number: 14, clue: "underjordens gud", answerLen: "5" }, 
-{ number: 18, clue: "Förkortning för Försvarets telenät", answerLen: "3" }, 
-{ number: 20, clue: "fransk favorit till kött", answerLen: "3" }, 
-{ number: 21, clue: "Ukrainas landsdomän på internet", answerLen: "2" }, 
-{ number: 22, clue: "motsats till ut", answerLen: "2" }, 
-{ number: 23, clue: "Kemisk symbol för kväve", answerLen: "1" }, 
-{ number: 24, clue: "Tvåbokstavskod för Ghana i ISO-systemet", answerLen: "2" }, 
-{ number: 25, clue: "Andraperson plural i vardagligt tal", answerLen: "2" }, 
-{ number: 26, clue: "Kemisk symbol för grundämnet med atomnummer 22", answerLen: "2" }, 
+{ number: 1, clue: "Kadaver av ett dött djur", answerLen: "2" }, 
+{ number: 2, clue: "önskade trosor av Shenron", answerLen: "6" }, 
+{ number: 3, clue: "skor i äldre slang", answerLen: "5" }, 
+{ number: 4, clue: "Internetfenomen som betonar något extremt", answerLen: "2" }, 
+{ number: 5, clue: "ledare på den mystiska ön", answerLen: "5" }, 
+{ number: 7, clue: "får inte plats med mer", answerLen: "4" }, 
+{ number: 8, clue: "sci-fi pilot från Star Wars", answerLen: "3" }, 
 ],
         ai_gen_clues: [
-{ key: "ekläibtr", clue: "Inte ett etablerat svenskt ord, utan åtta tecken som motsvarar alfabetplatserna 5, 11, 12, 28, 9, 2, 20 och 18.", confidence: "96" }, 
-{ key: "ceackrog", clue: "Skriv ihop bokstäverna C, E, A, C, K, R, O och G, utan mellanrum.", confidence: "99" }, 
-{ key: "emokdöro", clue: "Skriv ihop de tre delarna emo, k och döro utan mellanrum.", confidence: "95" }, 
-{ key: "tn", clue: "Tunisien enligt ISO:s tvåbokstavskod", confidence: "96" }, 
-{ key: "td", clue: "Förkortning för teknisk dokumentation.", confidence: "95" }, 
-{ key: "gh", clue: "Tvåbokstavskod för Ghana i ISO-systemet", confidence: "98" }, 
-{ key: "oa", clue: "Skräna eller väsnas", confidence: "78" }, 
-{ key: "ti", clue: "Kemisk symbol för grundämnet med atomnummer 22", confidence: "96" }, 
-{ key: "ua", clue: "Ukrainas landsdomän på internet", confidence: "97" }, 
-{ key: "ftn", clue: "Förkortning för Försvarets telenät", confidence: "98" }, 
+{ key: "AOP", clue: "Ursprungsmärkningen på en äkta Roquefort", confidence: "84" }, 
+{ key: "POC", clue: "Vård nära patienten, snarare än på ett centrallaboratorium (engelsk medicinsk förkortning).", confidence: "82" }, 
+{ key: "ONK", clue: "Så kan en farbror noteras i en trång släktlista", confidence: "72" }, 
+{ key: "LU", clue: "Sällsynt jordartsmetall som används i vissa PET-detektorer, angiven med sin kemiska symbol.", confidence: "80" }, 
+{ key: "LS", clue: "Lesothos toppdomän på internet, angiven utan punkt", confidence: "80" }, 
 ]
     };
 
@@ -475,7 +439,7 @@ verticalClues: [
 // Build the grid
 // ------------------------------
 const grid = document.getElementById("grid");
-grid.style.setProperty("--cols", 12);
+grid.style.setProperty("--cols", 8);
 
 for (let r = 0; r < crossword.rows; r++) {
     for (let c = 0; c < crossword.cols; c++) {
@@ -646,7 +610,7 @@ document.getElementById("validateBtn").addEventListener("click", () => {
         //todo: add some kind of celebration?
 
         const storage = loadStorageSet();
-        storage.add("2026-11-29");
+        storage.add("2026-11-30");
         saveStorageSet(storage);
     }
 });
