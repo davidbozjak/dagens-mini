@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Daily SE Mini Tuesday, 2026-12-01</title>
+    <title>Daily SE Mini Monday, 2026-11-30</title>
 
     <style>
     :root {
@@ -345,7 +345,7 @@
 </head>
 <body>
 
-<h2>Daily SE Mini Tuesday, 2026-12-01</h2>
+<h2>Daily SE Mini Monday, 2026-11-30</h2>
 
 <div id="grid"></div>
 
@@ -396,59 +396,45 @@ const isAdmin =
 // Crossword Data Structure
 // ------------------------------
     const crossword = {
-        	cols: 10, 
-	rows: 10, 
+        	cols: 8, 
+	rows: 8, 
 solution: [ 
-		[null, "1", "2", "3", null, "4", null, "5", null, null, ],
-		["6", "U", "L", "F", "7", "E", "8", "N", "R", null, ],
-		["9", "A", "10", "L", "L", "C", "11", "I", "D", null, ],
-		[null, "12", "P", "A", "U", "L", "13", "N", "14", null, ],
-		["15", "E", "E", "S", "C", "I", "J", "T", "C", null, ],
-		["16", "V", "R", "H", "A", "P", "O", "E", "Y", null, ],
-		["17", "E", "U", "18", "R", "S", "O", "N", "K", null, ],
-		[null, "19", "20", "F", "I", "E", "N", "D", "E", null, ],
-		["21", "P", "O", "P", "O", "22", "A", "O", "L", null, ],
-		[null, null, null, null, null, null, null, null, null, null, ],
+		[null, "1", "2", "3", null, null, null, null, ],
+		["4", "a", "o", "p", "5", null, "6", null, ],
+		["7", "s", "o", "j", "a", "8", "c", null, ],
+		[null, "9", "l", "u", "f", "f", "y", null, ],
+		["10", "p", "o", "c", "11", "u", "r", null, ],
+		["12", "o", "n", "k", "13", "l", "u", null, ],
+		["14", "e", "g", null, "15", "l", "s", null, ],
+		[null, null, null, null, null, null, null, null, ],
 	],
         horizontalClues: [
-{ number: 6, clue: "Vanligt svenskt manligt namn", answerLen: "3"}, 
-{ number: 7, clue: "Sveriges vanligaste vokal", answerLen: "1"}, 
-{ number: 8, clue: "Identifierar rätt rad i listan", answerLen: "2"}, 
-{ number: 9, clue: "Först ut i alfabetet", answerLen: "1"}, 
-{ number: 10, clue: "Bolagsform där ägarens privata ansvar normalt är begränsat", answerLen: "3"}, 
-{ number: 11, clue: "Kort med ditt namn", answerLen: "2"}, 
-{ number: 12, clue: "Sci-fi huvudperson i Dune", answerLen: "4"}, 
-{ number: 13, clue: "Kemisk symbol för kväve", answerLen: "1"}, 
-{ number: 15, clue: "Bokstavssträng som kunde stå på en robotbricka", answerLen: "8"}, 
-{ number: 16, clue: "Nonsensord som kunde stå på en utomjordisk dörr", answerLen: "8"}, 
-{ number: 17, clue: "Samarbetet som Sverige är medlem i", answerLen: "2"}, 
-{ number: 18, clue: "Fiktivt lösenord som en rymdkapten knappar in", answerLen: "5"}, 
-{ number: 20, clue: "Person som hjälper dig flytta ännu mindre", answerLen: "6"}, 
-{ number: 21, clue: "Assistent hos Kami", answerLen: "4"}, 
-{ number: 22, clue: "90-talets internetjätte som skickade ut miljontals provskivor", answerLen: "3"}, 
+{ number: 4, clue: "Ursprungsmärkningen på en äkta Roquefort", answerLen: "3"}, 
+{ number: 7, clue: "asiens vanligaste bordssås", answerLen: "4"}, 
+{ number: 8, clue: "vanlig i engelsk stavning", answerLen: "1"}, 
+{ number: 9, clue: "pirat av gummi", answerLen: "5"}, 
+{ number: 11, clue: "kan tiden", answerLen: "2"}, 
+{ number: 10, clue: "Vård nära patienten, snarare än på ett centrallaboratorium (engelsk medicinsk förkortning).", answerLen: "3"}, 
+{ number: 12, clue: "Så kan en farbror noteras i en trång släktlista", answerLen: "3"}, 
+{ number: 13, clue: "Sällsynt jordartsmetall som används i vissa PET-detektorer, angiven med sin kemiska symbol.", answerLen: "2"}, 
+{ number: 14, clue: "Engelsk förkortning för ”for example”, skriven utan punkter.", answerLen: "2"},
+{ number: 15, clue: "Lesothos toppdomän på internet, angiven utan punkt", answerLen: "2"},
 ],  
 verticalClues: [
-{ number: 1, clue: "Ukrainas landsdomän på internet", answerLen: "2" }, 
-{ number: 2, clue: "Finns mitt i ölglas", answerLen: "1" }, 
-{ number: 3, clue: "Springer ifrån trafiken", answerLen: "5" }, 
-{ number: 4, clue: "Utvecklingsmiljö från Java-eran", answerLen: "7" }, 
-{ number: 5, clue: "Företaget bakom många barndomar", answerLen: "8" }, 
-{ number: 7, clue: "Känner av allas aura", answerLen: "7" }, 
-{ number: 10, clue: "Land med Machu Picchu", answerLen: "4" }, 
-{ number: 12, clue: "Robot i WALL-E", answerLen: "3" }, 
-{ number: 13, clue: "Polis i Kepler-böckerna", answerLen: "5" }, 
-{ number: 14, clue: "Självdrivet fordon", answerLen: "5" }, 
-{ number: 18, clue: "Juridisk beteckning för en människa, till skillnad från ett företag", answerLen: "2" }, 
-{ number: 19, clue: "Bokstaven mellan O och Q", answerLen: "1" }, 
-{ number: 20, clue: "Dyker ofta upp mellan två namn", answerLen: "1" }, 
+{ number: 1, clue: "Kadaver av ett dött djur", answerLen: "2" }, 
+{ number: 2, clue: "önskade trosor av Shenron", answerLen: "6" }, 
+{ number: 3, clue: "skor i äldre slang", answerLen: "5" }, 
+{ number: 5, clue: "Internetfenomen som betonar något extremt", answerLen: "2" }, 
+{ number: 6, clue: "ledare på den mystiska ön", answerLen: "5" }, 
+{ number: 8, clue: "får inte plats med mer", answerLen: "4" }, 
+{ number: 9, clue: "sci-fi pilot från Star Wars", answerLen: "3" }, 
 ],
         ai_gen_clues: [
-{ key: "EESCIJTC", clue: "Bokstavssträng som kunde stå på en robotbricka", confidence: "58" }, 
-{ key: "VRHAPOEY", clue: "Nonsensord som kunde stå på en utomjordisk dörr", confidence: "50" }, 
-{ key: "LLC", clue: "Bolagsform där ägarens privata ansvar normalt är begränsat", confidence: "74" }, 
-{ key: "RSONK", clue: "Fiktivt lösenord som en rymdkapten knappar in", confidence: "50" }, 
-{ key: "FP", clue: "Juridisk beteckning för en människa, till skillnad från ett företag", confidence: "78" }, 
-{ key: "AOL", clue: "90-talets internetjätte som skickade ut miljontals provskivor", confidence: "85" }, 
+{ key: "AOP", clue: "Ursprungsmärkningen på en äkta Roquefort", confidence: "84" }, 
+{ key: "POC", clue: "Vård nära patienten, snarare än på ett centrallaboratorium (engelsk medicinsk förkortning).", confidence: "82" }, 
+{ key: "ONK", clue: "Så kan en farbror noteras i en trång släktlista", confidence: "72" }, 
+{ key: "LU", clue: "Sällsynt jordartsmetall som används i vissa PET-detektorer, angiven med sin kemiska symbol.", confidence: "80" }, 
+{ key: "LS", clue: "Lesothos toppdomän på internet, angiven utan punkt", confidence: "80" }, 
 ]
     };
 
@@ -458,7 +444,7 @@ verticalClues: [
 // Build the grid
 // ------------------------------
 const grid = document.getElementById("grid");
-grid.style.setProperty("--cols", 10);
+grid.style.setProperty("--cols", 8);
 
 for (let r = 0; r < crossword.rows; r++) {
     for (let c = 0; c < crossword.cols; c++) {
@@ -629,7 +615,7 @@ document.getElementById("validateBtn").addEventListener("click", () => {
         //todo: add some kind of celebration?
 
         const storage = loadStorageSet();
-        storage.add("2026-12-01");
+        storage.add("2026-11-30");
         saveStorageSet(storage);
     }
 });
