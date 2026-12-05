@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Daily SE Mini Saturday, 2026-12-05</title>
+    <title>Daily SE Mini Sunday, 2026-12-06</title>
 
     <style>
     :root {
@@ -345,7 +345,7 @@
 </head>
 <body>
 
-<h2>Daily SE Mini Saturday, 2026-12-05</h2>
+<h2>Daily SE Mini Sunday, 2026-12-06</h2>
 
 <div id="grid"></div>
 
@@ -396,101 +396,83 @@ const isAdmin =
 // Crossword Data Structure
 // ------------------------------
     const crossword = {
-        	cols: 14, 
-	rows: 14, 
+        	cols: 12, 
+	rows: 12, 
 solution: [ 
-		[null, "1", "2", "3", "4", "5", null, null, null, null, "6", "7", null, null, ],
-		["8", "C", "Y", "K", "E", "L", "9", null, "10", "11", "Å", "S", null, null, ],
-		["12", "H", "13", "O", "K", "14", "P", "15", "E", "H", "N", "E", null, null, ],
-		["16", "I", "L", "17", "A", "O", "L", "18", "L", "A", "G", "L", null, null, ],
-		["19", "A", "20", "21", "22", "J", "U", "B", "I", "L", "E", "E", null, null, ],
-		["23", "O", "P", "S", "24", "J", "T", "J", "N", "25", "R", "N", null, null, ],
-		["26", "T", "O", "M", "27", "O", "O", "Ö", "28", "O", "M", "29", "30", null, ],
-		["31", "Z", "Y", "X", "32", "J", "33", "R", "34", "N", "A", "S", "H", null, ],
-		["35", "U", "R", null, null, "36", "37", "K", "H", "D", "N", "E", "O", null, ],
-		[null, null, null, "38", "39", "V", "A", "S", "A", "40", "L", "E", "T", null, ],
-		[null, null, "41", "A", "V", "A", "L", "O", "N", "42", "A", "D", "H", null, ],
-		[null, "43", "H", "I", "P", "H", "O", "P", "44", "B", "N", null, null, null, ],
-		[null, "45", "Y", null, "46", "K", "A", "P", "47", "F", "D", null, null, null, ],
-		[null, null, null, null, null, null, null, null, null, null, null, null, null, null, ],
+		[null, "1", "2", "3", null, "4", "5", "6", "7", null, "8", null, ],
+		["9", "S", "O", "L", "10", "S", "I", "D", "A", "11", "R", null, ],
+		[null, "12", "D", "U", "M", "13", "M", null, "14", "R", "A", null, ],
+		["15", "G", "I", "F", "T", "16", "M", "17", "L", "O", "D", null, ],
+		["18", "H", "E", "F", "19", "L", "U", null, "20", "U", "A", null, ],
+		[null, null, "21", "Y", "T", "A", "N", "22", "D", "S", "R", null, ],
+		[null, "23", "24", null, "25", "V", "I", "R", "U", "S", "26", null, ],
+		["27", "B", "F", "28", "G", "E", "T", "29", "B", "E", "K", null, ],
+		["30", "C", "A", "S", "H", "31", "E", "G", "32", "A", "Ä", null, ],
+		[null, "33", "M", "E", "O", "W", "T", "H", "34", "U", "K", null, ],
+		["35", "R", "A", "G", "E", null, null, null, null, null, null, null, ],
+		[null, null, null, null, null, null, null, null, null, null, null, null, ],
 	],
         horizontalClues: [
-{ number: 8, clue: "Transportmedel med trampor", answerLen: "5"}, 
-{ number: 11, clue: "Höjdrygg", answerLen: "2"}, 
-{ number: 12, clue: "Gömmer sig i hej", answerLen: "1"}, 
-{ number: 13, clue: "En teori om uttryckets ursprung pekar på en skämtsam stavning av ”all correct”.", answerLen: "2"}, 
-{ number: 14, clue: "Bokstaven mellan O och Q", answerLen: "1"}, 
-{ number: 15, clue: "Fransk nätencyklopedi om Europas historia, knuten till Sorbonne", answerLen: "4"}, 
-{ number: 16, clue: "Kortvarig vindstöt", answerLen: "2"}, 
-{ number: 17, clue: "90-talets internetjätte som skickade ut miljontals provskivor", answerLen: "3"}, 
-{ number: 18, clue: "Så kunde ”på lagligt sätt” förkortas i äldre svensk text", answerLen: "4"}, 
-{ number: 19, clue: "Första bokstaven i alfabetet", answerLen: "1"}, 
-{ number: 22, clue: "Marvelhjälte med fyrverkerikrafter", answerLen: "7"}, 
-{ number: 23, clue: "Gudinna för rikedom", answerLen: "3"}, 
-{ number: 24, clue: "En tänkbar snabbfras i initialform: «Jag tar gärna jobbet nu».", answerLen: "4"}, 
-{ number: 25, clue: "Kemisk symbol för grundämnet radon", answerLen: "2"}, 
-{ number: 26, clue: "Eko i innehållet", answerLen: "3"}, 
-{ number: 27, clue: "Ljudet av någon som först blir förvånad och sedan osäker", answerLen: "3"}, 
-{ number: 28, clue: "Hamlets stora fråga kretsar ___ existensen", answerLen: "2"}, 
-{ number: 31, clue: "Halstablett vid ont i halsen", answerLen: "3"}, 
-{ number: 32, clue: "Tionde bokstaven i alfabetet", answerLen: "1"}, 
-{ number: 33, clue: "Bokstaven före S i alfabetet", answerLen: "1"}, 
-{ number: 34, clue: "Nobelpristagare i ekonomi", answerLen: "4"}, 
-{ number: 35, clue: "Kan tiden", answerLen: "2"}, 
-{ number: 37, clue: "Påhittat kodnamn i ett ännu oskrivet rymdäventyr", answerLen: "6"}, 
-{ number: 39, clue: "Grundade den svenska nationalstaten", answerLen: "4"}, 
-{ number: 40, clue: "Engelska skapelseordet före ”there be light” i King James-bibeln", answerLen: "3"}, 
-{ number: 41, clue: "Mytisk ö i Arthurlegenden", answerLen: "6"}, 
-{ number: 42, clue: "Alkohol dämpar detta hormon, så kroppen gör mer urin.", answerLen: "3"}, 
-{ number: 43, clue: "Rym och beats sedan Bronx", answerLen: "6"}, 
-{ number: 44, clue: "Vilken kemisk formel hör till hexagonalt bornitrid, ibland kallat vit grafit?", answerLen: "2"}, 
-{ number: 45, clue: "Sista vanliga vokalen", answerLen: "1"}, 
-{ number: 46, clue: "Del av en bok", answerLen: "3"}, 
-{ number: 47, clue: "Någon som haft rollen tidigare", answerLen: "2"}, 
+{ number: 9, clue: "Solgud i Rom", answerLen: "3"}, 
+{ number: 10, clue: "Fläskdetalj som blev bacon", answerLen: "4"}, 
+{ number: 11, clue: "Viktigt ljud i motorer", answerLen: "1"}, 
+{ number: 12, clue: "Går frivilligt in i glasdörrar", answerLen: "3"}, 
+{ number: 13, clue: "Mått för lite längre saker", answerLen: "1"}, 
+{ number: 14, clue: "Solguden", answerLen: "2"}, 
+{ number: 15, clue: "Motståndare till skilsmässa eller hälsa", answerLen: "4"}, 
+{ number: 16, clue: "Bokstaven före N.", answerLen: "1"}, 
+{ number: 17, clue: "Kontrollerar lodlinje", answerLen: "3"}, 
+{ number: 18, clue: "På nederländska: ”jag lyfter”", answerLen: "3"}, 
+{ number: 19, clue: "Sällsynt jordartsmetall som används i vissa PET-detektorer, angiven med sin kemiska symbol.", answerLen: "2"}, 
+{ number: 20, clue: "Ukrainas landsdomän på internet", answerLen: "2"}, 
+{ number: 21, clue: "Överst på vattnet", answerLen: "4"}, 
+{ number: 22, clue: "Spelinitialer för den remastrade utgåvan av FromSoftwares första Dark Souls.", answerLen: "3"}, 
+{ number: 25, clue: "Smittämne utan egen cell", answerLen: "5"}, 
+{ number: 27, clue: "Förkortning för stort datum", answerLen: "2"}, 
+{ number: 28, clue: "Djur med horn", answerLen: "3"}, 
+{ number: 29, clue: "Kolsvart och klibbig massa i äldre språkbruk", answerLen: "3"}, 
+{ number: 30, clue: "Engelskt ord för svensk bristvara", answerLen: "4"}, 
+{ number: 31, clue: "Engelsk förkortning för ”for example”, skriven utan punkter.", answerLen: "2"}, 
+{ number: 32, clue: "Vokalsekvens som går från svenskans far till svenskans här", answerLen: "2"}, 
+{ number: 33, clue: "Pratglad katt med mynt i pannan", answerLen: "6"}, 
+{ number: 34, clue: "Storbritanniens två bokstäver", answerLen: "2"}, 
+{ number: 35, clue: "Starkt missnöje med ljudnivå", answerLen: "4"}, 
 ],  
 verticalClues: [
-{ number: 1, clue: "Liten vän till Tien", answerLen: "8" }, 
-{ number: 2, clue: "Sista vanliga vokalen", answerLen: "1" }, 
-{ number: 3, clue: "Djur som ger mjölk", answerLen: "2" }, 
-{ number: 4, clue: "Farkost för stilla vatten", answerLen: "3" }, 
-{ number: 5, clue: "Finns mitt i ölglas", answerLen: "1" }, 
-{ number: 6, clue: "Höga kusten innan den blev turistmål", answerLen: "12" }, 
-{ number: 7, clue: "Används i elektronik", answerLen: "5" }, 
-{ number: 9, clue: "Hund utan byxor", answerLen: "5" }, 
-{ number: 10, clue: "Vanligt svenskt kvinnligt namn", answerLen: "4" }, 
-{ number: 11, clue: "Ai från 2001: Ett rymdäventyr", answerLen: "3" }, 
-{ number: 13, clue: "Bokstaven efter k", answerLen: "1" }, 
-{ number: 14, clue: "När ett oj inte räcker", answerLen: "5" }, 
-{ number: 18, clue: "Trivs gärna nära björkar", answerLen: "9" }, 
-{ number: 20, clue: "Anagram av Pyro, den eldkastande X-Men-skurken", answerLen: "4" }, 
-{ number: 21, clue: "Hondas kantiga japanska minibuss från 1990-talet, med modellnamn utan bindestreck", answerLen: "3" }, 
-{ number: 25, clue: "Motsats till god", answerLen: "3" }, 
-{ number: 29, clue: "Sak som ingen borde röra", answerLen: "4" }, 
-{ number: 30, clue: "Värld av snö och tauntauns", answerLen: "4" }, 
-{ number: 34, clue: "Sci-fi smugglare från Star Wars", answerLen: "3" }, 
-{ number: 36, clue: "Bionicle-robot som håller ordning på gatorna", answerLen: "4" }, 
-{ number: 37, clue: "Släkte bland björnspinnarna", answerLen: "4" }, 
-{ number: 38, clue: "Kortform för artificiell intelligens.", answerLen: "2" }, 
-{ number: 39, clue: "Förkortning på byggplanen för en maskin som kan minska husets uppvärmningskostnad", answerLen: "2" }, 
-{ number: 41, clue: "Människokroppens stortsa organ", answerLen: "2" }, 
-{ number: 42, clue: "Förkortning för stort datum", answerLen: "2" }, 
+{ number: 1, clue: "Slingrig bokstav", answerLen: "1" }, 
+{ number: 2, clue: "Garfields godtrogna kompis", answerLen: "4" }, 
+{ number: 3, clue: "Mest optimistisk pirat", answerLen: "5" }, 
+{ number: 4, clue: "Ormlik bokstav", answerLen: "1" }, 
+{ number: 5, clue: "Skydd mot sjukdom", answerLen: "9" }, 
+{ number: 6, clue: "Bokstav före e", answerLen: "1" }, 
+{ number: 7, clue: "Svenska alfabetets första bokstav", answerLen: "1" }, 
+{ number: 8, clue: "System för ekon av radiovågor", answerLen: "5" }, 
+{ number: 10, clue: "Symbol för megaton", answerLen: "2" }, 
+{ number: 11, clue: "Samhällskontraktets filosof", answerLen: "8" }, 
+{ number: 12, clue: "Tvåbokstavskod för Ghana i ISO-systemet", answerLen: "2" }, 
+{ number: 14, clue: "Finns mitt i ölglas", answerLen: "1" }, 
+{ number: 16, clue: "Träplattform för heta bad", answerLen: "4" }, 
+{ number: 19, clue: "En symbol för temperatur i fysiken", answerLen: "1" }, 
+{ number: 20, clue: "Reggae med extra ekon", answerLen: "3" }, 
+{ number: 22, clue: "Bokstav som många skorr", answerLen: "1" }, 
+{ number: 23, clue: "I engelska historieböcker står denna markering efter ett årtal före Kristus", answerLen: "2" }, 
+{ number: 24, clue: "Ryktets gudinna", answerLen: "4" }, 
+{ number: 25, clue: "Skotskt dialektord för att lämna en plats", answerLen: "4" }, 
+{ number: 26, clue: "Något som försvinner från tallriken", answerLen: "3" }, 
+{ number: 28, clue: "Motsats till snabb", answerLen: "3" }, 
+{ number: 29, clue: "Initialförkortning för den långlivade amerikanska sjukhusserien med den engelska titeln General Hospital.", answerLen: "2" }, 
+{ number: 31, clue: "Dubbel-U i engelska alfabetet", answerLen: "1" }, 
+{ number: 33, clue: "Bokstaven före S i alfabetet", answerLen: "1" }, 
 ],
         ai_gen_clues: [
-{ key: "OK", clue: "En teori om uttryckets ursprung pekar på en skämtsam stavning av ”all correct”.", confidence: "77" }, 
-{ key: "POYR", clue: "Anagram av Pyro, den eldkastande X-Men-skurken", confidence: "75" }, 
-{ key: "SMX", clue: "Hondas kantiga japanska minibuss från 1990-talet, med modellnamn utan bindestreck", confidence: "79" }, 
-{ key: "JTJN", clue: "En tänkbar snabbfras i initialform: «Jag tar gärna jobbet nu».", confidence: "59" }, 
-{ key: "OOÖ", clue: "Ljudet av någon som först blir förvånad och sedan osäker", confidence: "65" }, 
-{ key: "VP", clue: "Förkortning på byggplanen för en maskin som kan minska husets uppvärmningskostnad", confidence: "79" }, 
-{ key: "VAHK", clue: "Bionicle-robot som håller ordning på gatorna", confidence: "75" }, 
-{ key: "KHDNEO", clue: "Påhittat kodnamn i ett ännu oskrivet rymdäventyr", confidence: "40" }, 
-{ key: "ALOA", clue: "Släkte bland björnspinnarna", confidence: "76" }, 
-{ key: "EHNE", clue: "Fransk nätencyklopedi om Europas historia, knuten till Sorbonne", confidence: "77" }, 
-{ key: "LAGL", clue: "Så kunde ”på lagligt sätt” förkortas i äldre svensk text", confidence: "68" }, 
-{ key: "OM", clue: "Hamlets stora fråga kretsar ___ existensen", confidence: "82" }, 
-{ key: "BN", clue: "Vilken kemisk formel hör till hexagonalt bornitrid, ibland kallat vit grafit?", confidence: "83" }, 
-{ key: "LET", clue: "Engelska skapelseordet före ”there be light” i King James-bibeln", confidence: "85" }, 
-{ key: "ADH", clue: "Alkohol dämpar detta hormon, så kroppen gör mer urin.", confidence: "84" }, 
+{ key: "HEF", clue: "På nederländska: ”jag lyfter”", confidence: "85" }, 
+{ key: "BC", clue: "I engelska historieböcker står denna markering efter ett årtal före Kristus", confidence: "83" }, 
+{ key: "GHOE", clue: "Skotskt dialektord för att lämna en plats", confidence: "66" }, 
+{ key: "LAVE", clue: "Träplattform för heta bad", confidence: "73" }, 
+{ key: "DSR", clue: "Spelinitialer för den remastrade utgåvan av FromSoftwares första Dark Souls.", confidence: "83" }, 
+{ key: "BEK", clue: "Kolsvart och klibbig massa i äldre språkbruk", confidence: "75" }, 
+{ key: "GH", clue: "Initialförkortning för den långlivade amerikanska sjukhusserien med den engelska titeln General Hospital.", confidence: "83" }, 
+{ key: "AÄ", clue: "Vokalsekvens som går från svenskans far till svenskans här", confidence: "72" }, 
 ]
     };
 
@@ -500,7 +482,7 @@ verticalClues: [
 // Build the grid
 // ------------------------------
 const grid = document.getElementById("grid");
-grid.style.setProperty("--cols", 14);
+grid.style.setProperty("--cols", 12);
 
 for (let r = 0; r < crossword.rows; r++) {
     for (let c = 0; c < crossword.cols; c++) {
@@ -671,7 +653,7 @@ document.getElementById("validateBtn").addEventListener("click", () => {
         //todo: add some kind of celebration?
 
         const storage = loadStorageSet();
-        storage.add("2026-12-05");
+        storage.add("2026-12-06");
         saveStorageSet(storage);
     }
 });
