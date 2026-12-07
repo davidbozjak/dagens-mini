@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Daily SE Mini Monday, 2026-12-07</title>
+    <title>Daily SE Mini Tuesday, 2026-12-08</title>
 
     <style>
     :root {
@@ -345,7 +345,7 @@
 </head>
 <body>
 
-<h2>Daily SE Mini Monday, 2026-12-07</h2>
+<h2>Daily SE Mini Tuesday, 2026-12-08</h2>
 
 <div id="grid"></div>
 
@@ -396,45 +396,63 @@ const isAdmin =
 // Crossword Data Structure
 // ------------------------------
     const crossword = {
-        	cols: 8, 
-	rows: 8, 
+        	cols: 10, 
+	rows: 10, 
 solution: [ 
-		[null, null, null, null, "1", "2", "3", null, ],
-		[null, null, "4", "5", "P", "E", "R", null, ],
-		[null, "6", "K", "V", "Ä", "V", "E", null, ],
-		["7", "M", "O", "T", "I", "O", "N", null, ],
-		["8", "Ä", "9", "10", "11", "12", "13", null, ],
-		["14", "T", "E", "R", "E", "S", "A", null, ],
-		["15", "T", "A", "N", "K", "E", "R", null, ],
-		[null, null, null, null, null, null, null, null, ],
+		[null, null, "1", "2", null, null, "3", "4", null, null, ],
+		[null, "5", "G", "W", null, "6", "T", "V", null, null, ],
+		["7", "L", "8", "A", "9", "C", "E", "I", "10", null, ],
+		["11", "J", "E", "T", "12", "Y", "13", "L", "G", null, ],
+		[null, "14", "S", "T", "I", "L", "G", "A", "R", null, ],
+		[null, null, "15", "16", "H", "O", "J", "17", "U", null, ],
+		[null, "18", "I", "R", "A", "N", "19", "D", "N", null, ],
+		[null, "20", "P", "A", "X", "21", "A", "F", "K", null, ],
+		[null, null, "22", "C", "I", "N", "T", "R", "A", null, ],
+		[null, null, null, null, null, null, null, null, null, null, ],
 	],
         horizontalClues: [
-{ number: 5, clue: "Fick svenska folket att prata pengar", answerLen: "3"}, 
-{ number: 6, clue: "Största delen av luften", answerLen: "5"}, 
-{ number: 7, clue: "Något riksdagen kan rösta om", answerLen: "6"}, 
-{ number: 8, clue: "Vokalen före ö", answerLen: "1"}, 
-{ number: 14, clue: "Nobelpristagare och nunna", answerLen: "6"}, 
-{ number: 15, clue: "Fartyg med flytande last", answerLen: "6"}, 
+{ number: 5, clue: "Trivs bäst med brott och viltkött", answerLen: "2"}, 
+{ number: 6, clue: "Bildskärm i vardagsrum", answerLen: "2"}, 
+{ number: 7, clue: "Finns mitt i ölglas", answerLen: "1"}, 
+{ number: 8, clue: "Svenska alfabetets första bokstav", answerLen: "1"}, 
+{ number: 9, clue: "Kod för flygresenärer till norra Thailand", answerLen: "3"}, 
+{ number: 11, clue: "Något som låter dyrt", answerLen: "3"}, 
+{ number: 12, clue: "Sista vanliga vokalen", answerLen: "1"}, 
+{ number: 13, clue: "Vitvarutillverkare vars logotyp formar ett ansikte av två bokstäver", answerLen: "2"}, 
+{ number: 14, clue: "Sci-fi ledare bland fremen", answerLen: "7"}, 
+{ number: 16, clue: "Motorcykel i vardagstal", answerLen: "3"}, 
+{ number: 17, clue: "Bokstav mellan T och V", answerLen: "1"}, 
+{ number: 18, clue: "Persiskt land", answerLen: "4"}, 
+{ number: 19, clue: "Sveriges största morgontidning", answerLen: "2"}, 
+{ number: 20, clue: "Fredens gudinna", answerLen: "3"}, 
+{ number: 21, clue: "Kroppen är här, spelaren borta", answerLen: "3"}, 
+{ number: 22, clue: "Ciris hemland", answerLen: "6"}, 
 ],  
 verticalClues: [
-{ number: 1, clue: "Finskt vardagstal för ”mot”, i uttryck om riktning", answerLen: "3" }, 
-{ number: 2, clue: "Las Vegas-turnering som samlar världseliten i Street Fighter och Tekken.", answerLen: "3" }, 
-{ number: 3, clue: "Motsats till smutsig", answerLen: "3" }, 
-{ number: 4, clue: "Djur som ger mjölk", answerLen: "2" }, 
-{ number: 5, clue: "Ben & Jerry’s hemstat i amerikanskt adressformat", answerLen: "2" }, 
-{ number: 6, clue: "Ångrar ibland senaste portionen", answerLen: "4" }, 
-{ number: 9, clue: "Stor spel förlag", answerLen: "2" }, 
-{ number: 10, clue: "Kemisk symbol för grundämnet radon", answerLen: "2" }, 
-{ number: 11, clue: "Lövträd med ekollon", answerLen: "2" }, 
-{ number: 12, clue: "Spanskt reflexivt pronomen", answerLen: "2" }, 
-{ number: 13, clue: "Tekniken som låter Pokémon synas i mobilens kameravy", answerLen: "2" }, 
+{ number: 1, clue: "Bokstaven efter f", answerLen: "1" }, 
+{ number: 2, clue: "Enhet för effekt", answerLen: "4" }, 
+{ number: 3, clue: "Varm dryck", answerLen: "2" }, 
+{ number: 4, clue: "Sova utan att sova", answerLen: "4" }, 
+{ number: 5, clue: "De två första bokstäverna i ordet för motsatsen till mörker.", answerLen: "2" }, 
+{ number: 6, clue: "Maskin som gärna utger sig för att vara människa", answerLen: "5" }, 
+{ number: 8, clue: "Spaniens toppdomän på internet", answerLen: "2" }, 
+{ number: 10, clue: "Sak vars riktiga namn glömts bort", answerLen: "6" }, 
+{ number: 12, clue: "Påhittat anropsnamn för ett rymdskepp i en egen sci-fi-värld", answerLen: "5" }, 
+{ number: 13, clue: "Kort julhälsning i sms", answerLen: "2" }, 
+{ number: 15, clue: "Internetprotokoll, viktigt för nätverk", answerLen: "2" }, 
+{ number: 16, clue: "Gammal brittisk bilistorganisation, grundad på 1800-talet", answerLen: "3" }, 
+{ number: 17, clue: "Gen som bidrar till röda och violetta blomfärger", answerLen: "3" }, 
+{ number: 19, clue: "Kemisk symbol för den radioaktiva halogenen med atomnummer 85", answerLen: "2" }, 
+{ number: 21, clue: "Kemisk symbol för kväve", answerLen: "1" }, 
 ],
         ai_gen_clues: [
-{ key: "VT", clue: "Ben & Jerry’s hemstat i amerikanskt adressformat", confidence: "83" }, 
-{ key: "PÄI", clue: "Finskt vardagstal för ”mot”, i uttryck om riktning", confidence: "73" }, 
-{ key: "EVO", clue: "Las Vegas-turnering som samlar världseliten i Street Fighter och Tekken.", confidence: "84" }, 
-{ key: "SE", clue: "Spanskt reflexivt pronomen", confidence: "78" }, 
-{ key: "AR", clue: "Tekniken som låter Pokémon synas i mobilens kameravy", confidence: "86" }, 
+{ key: "RAC", clue: "Gammal brittisk bilistorganisation, grundad på 1800-talet", confidence: "79" }, 
+{ key: "CEI", clue: "Kod för flygresenärer till norra Thailand", confidence: "80" }, 
+{ key: "IHAXI", clue: "Påhittat anropsnamn för ett rymdskepp i en egen sci-fi-värld", confidence: "49" }, 
+{ key: "LG", clue: "Vitvarutillverkare vars logotyp formar ett ansikte av två bokstäver", confidence: "82" }, 
+{ key: "GJ", clue: "Kort julhälsning i sms", confidence: "78" }, 
+{ key: "AT", clue: "Kemisk symbol för den radioaktiva halogenen med atomnummer 85", confidence: "78" }, 
+{ key: "DFR", clue: "Gen som bidrar till röda och violetta blomfärger", confidence: "79" }, 
 ]
     };
 
@@ -444,7 +462,7 @@ verticalClues: [
 // Build the grid
 // ------------------------------
 const grid = document.getElementById("grid");
-grid.style.setProperty("--cols", 8);
+grid.style.setProperty("--cols", 10);
 
 for (let r = 0; r < crossword.rows; r++) {
     for (let c = 0; c < crossword.cols; c++) {
@@ -615,7 +633,7 @@ document.getElementById("validateBtn").addEventListener("click", () => {
         //todo: add some kind of celebration?
 
         const storage = loadStorageSet();
-        storage.add("2026-12-07");
+        storage.add("2026-12-08");
         saveStorageSet(storage);
     }
 });
