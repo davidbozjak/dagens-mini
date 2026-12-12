@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Daily SE Mini Saturday, 2026-12-12</title>
+    <title>Daily SE Mini Sunday, 2026-12-13</title>
 
     <style>
     :root {
@@ -345,7 +345,7 @@
 </head>
 <body>
 
-<h2>Daily SE Mini Saturday, 2026-12-12</h2>
+<h2>Daily SE Mini Sunday, 2026-12-13</h2>
 
 <div id="grid"></div>
 
@@ -396,102 +396,75 @@ const isAdmin =
 // Crossword Data Structure
 // ------------------------------
     const crossword = {
-        	cols: 14, 
-	rows: 14, 
+        	cols: 12, 
+	rows: 12, 
 solution: [ 
-		[null, "1", "2", null, "3", null, "4", "5", "6", null, "7", "8", null, null, ],
-		["9", "R", "E", "10", "I", "11", "N", "E", "U", "R", "O", "N", null, null, ],
-		["12", "E", "V", "E", "N", "T", "U", "E", "L", "L", "T", "13", null, null, ],
-		["14", "M", "E", "F", "15", null, "16", "S", "A", "G", "A", "N", "17", null, ],
-		["18", "O", "19", "S", "R", "20", null, null, "21", "S", "K", "22", "A", null, ],
-		["23", "T", "24", "A", "E", "K", "25", "26", "F", "L", "U", "O", "R", null, ],
-		["27", "E", "G", "28", "A", "R", "G", "29", "L", "30", "31", "S", "T", null, ],
-		[null, "32", "O", "33", "C", "O", "O", "S", "Y", "F", "34", "A", "I", null, ],
-		["35", "F", "R", "36", "H", "K", "K", "N", "G", "Y", "G", "K", "S", null, ],
-		["37", "R", "T", "38", "39", "O", "U", "O", "P", "V", "I", "A", "T", null, ],
-		["40", "I", "41", "S", "I", "D", "42", "O", "L", "A", "F", null, null, null, ],
-		["43", "S", "E", "N", "44", "I", "45", "P", "A", "L", "T", null, null, null, ],
-		["46", "K", "O", "B", "O", "L", "47", "Y", "N", "E", null, null, null, null, ],
-		[null, null, null, null, null, null, null, null, null, null, null, null, null, null, ],
+		[null, null, null, "1", "2", null, "3", "4", null, null, null, null, ],
+		[null, null, "5", "M", "L", "6", "V", "S", null, null, null, null, ],
+		[null, null, "7", "I", "O", "Z", "I", "A", null, "8", null, null, ],
+		[null, null, "9", "A", "G", "L", "N", "T", "10", "C", "11", null, ],
+		[null, "12", "U", "M", "O", "O", "G", "U", "13", "O", "A", null, ],
+		["14", "K", "R", "I", "S", "T", "E", "R", "15", "R", "N", null, ],
+		["16", "O", "A", null, "17", "Y", "18", "N", "A", "T", "K", null, ],
+		["19", "B", "N", null, null, "20", "L", "U", "G", "I", "A", null, ],
+		["21", "O", "U", null, "22", "23", "J", "S", "R", "M", "24", null, ],
+		["25", "L", "S", "26", "T", "P", "U", "27", "A", "Y", "O", null, ],
+		["28", "T", null, "29", "V", "I", "S", "A", "30", "K", "M", null, ],
+		[null, null, null, null, null, null, null, null, null, null, null, null, ],
 	],
         horizontalClues: [
-{ number: 9, clue: "Solmisationens tonstavelse efter do", answerLen: "2"}, 
-{ number: 10, clue: "Liten vokal med prick", answerLen: "1"}, 
-{ number: 11, clue: "Nervcell i hjärnan", answerLen: "6"}, 
-{ number: 12, clue: "Svensk försiktighet i ett ord", answerLen: "10"}, 
-{ number: 14, clue: "Spirometrimått för luftflödet vid forcerad utandning", answerLen: "3"}, 
-{ number: 16, clue: "Populär astronom och forskare", answerLen: "5"}, 
-{ number: 18, clue: "Vokal formad som sig själv", answerLen: "1"}, 
-{ number: 19, clue: "Statlig radio", answerLen: "2"}, 
-{ number: 21, clue: "ISO-kod för slovakiska", answerLen: "2"}, 
-{ number: 22, clue: "Svenska alfabetets första bokstav", answerLen: "1"}, 
-{ number: 23, clue: "Korsets favoritbokstav", answerLen: "1"}, 
-{ number: 24, clue: "Grekiskt lag med en dubbelhövdad örn på klubbmärket", answerLen: "3"}, 
-{ number: 26, clue: "Finns i tandkräm", answerLen: "5"}, 
-{ number: 27, clue: "Engelsk förkortning för ”for example”, skriven utan punkter.", answerLen: "2"}, 
-{ number: 28, clue: "Inte direkt på sitt solskenshumör", answerLen: "3"}, 
-{ number: 29, clue: "Bokstaven efter k", answerLen: "1"}, 
-{ number: 31, clue: "Kortnamn av två hopskrivna ord för rymdserien med kapten Kirk", answerLen: "2"}, 
-{ number: 32, clue: "Dyker ofta upp mellan två namn", answerLen: "1"}, 
-{ number: 33, clue: "Fiktiv beteckning på en okänd signal från rymden", answerLen: "6"}, 
-{ number: 34, clue: "Kortform för artificiell intelligens.", answerLen: "2"}, 
-{ number: 35, clue: "Ofta skrivet framför ett datum", answerLen: "2"}, 
-{ number: 36, clue: "Påhittat signalord från en främmande civilisation", answerLen: "9"}, 
-{ number: 37, clue: "Rysk internationell tv-kanal, tidigare känd under namnet Russia Today.", answerLen: "2"}, 
-{ number: 39, clue: "Märkligt lösenord på en utomjordisk dator i en tänkt film", answerLen: "8"}, 
-{ number: 40, clue: "Versal som kan stå för jaget på engelska.", answerLen: "1"}, 
-{ number: 41, clue: "Hjälper läsaren hitta rätt", answerLen: "3"}, 
-{ number: 42, clue: "Greve som förföljer Baudelaire-barnen i Lemony Snickets böcker", answerLen: "4"}, 
-{ number: 43, clue: "Motsats till tidig", answerLen: "3"}, 
-{ number: 44, clue: "Pronomen som motsvarar ”ni” i äldre svenskt tilltal", answerLen: "1"}, 
-{ number: 45, clue: "Norrländsk energiboll", answerLen: "4"}, 
-{ number: 46, clue: "Helig planet för kolonierna", answerLen: "5"}, 
-{ number: 47, clue: "Engelsk ändelse i namnet på kolväten med trippelbindning", answerLen: "3"}, 
+{ number: 5, clue: "AI-metod där datorn hittar mönster genom exempel; ofta benämnd med en engelsk term", answerLen: "2"}, 
+{ number: 6, clue: "I ett fightingspel ställs Ryu och Ken mot varandra med denna markör", answerLen: "2"}, 
+{ number: 7, clue: "Italienskt släktnamn, snarare än ett vanligt svenskt ord", answerLen: "5"}, 
+{ number: 9, clue: "HP:s tidigare mätinstrumentverksamhet, i vokallös namnform", answerLen: "5"}, 
+{ number: 10, clue: "Vanlig i engelsk stavning", answerLen: "1"}, 
+{ number: 12, clue: "Nigerianskt ortnamn med rötter i igbokulturen", answerLen: "6"}, 
+{ number: 13, clue: "DC-värld som fungerar som bas för de gröna lyktbärarna", answerLen: "2"}, 
+{ number: 14, clue: "Vanligt svenskt manligt namn", answerLen: "7"}, 
+{ number: 15, clue: "Kemisk symbol för grundämnet radon", answerLen: "2"}, 
+{ number: 16, clue: "Väktarnas hemvärld i DC:s kosmiska serier", answerLen: "2"}, 
+{ number: 17, clue: "Sista vanliga vokalen", answerLen: "1"}, 
+{ number: 19, clue: "Formeln för kubiskt bornitrid, ett slipmedel som används i skärverktyg.", answerLen: "2"}, 
+{ number: 20, clue: "Väktare av haven", answerLen: "5"}, 
+{ number: 21, clue: "Utan accent betyder det «eller» på franska; med grav accent frågar det «var?».", answerLen: "2"}, 
+{ number: 23, clue: "Organisation för reproduktionsmedicin i Japan, med en fyrbokstavsförkortning", answerLen: "4"}, 
+{ number: 25, clue: "Lesothos toppdomän på internet, angiven utan punkt", answerLen: "2"}, 
+{ number: 26, clue: "Materialet i många mjuka och böjliga 3D-printade prylar", answerLen: "3"}, 
+{ number: 27, clue: "Förnamn på komikern och skådespelaren Edebiri.", answerLen: "3"}, 
+{ number: 28, clue: "En symbol för temperatur i fysiken", answerLen: "1"}, 
+{ number: 29, clue: "En svensk person med gitarr", answerLen: "4"}, 
+{ number: 30, clue: "Något bilens mätare gillar", answerLen: "2"}, 
 ],  
 verticalClues: [
-{ number: 1, clue: "Jobba hemifrån i mjukisbyxor", answerLen: "6" }, 
-{ number: 2, clue: "Vit flygande robot på växtjakt", answerLen: "3" }, 
-{ number: 3, clue: "Motsats till ut", answerLen: "2" }, 
-{ number: 4, clue: "Marty McFlys motsats till framtiden när han talar om sin egen tid", answerLen: "2" }, 
-{ number: 5, clue: "Inre marknad utan fullt medlemskap", answerLen: "3" }, 
-{ number: 6, clue: "Rob Schneiders rollfigur i filmen 50 First Dates", answerLen: "3" }, 
-{ number: 7, clue: "Person som kan lite för mycket om anime", answerLen: "5" }, 
-{ number: 8, clue: "Bokstaven efter M i svenska alfabetet", answerLen: "1" }, 
-{ number: 10, clue: "Håller koll på livsmedelssäkerhet", answerLen: "4" }, 
-{ number: 11, clue: "En symbol för temperatur i fysiken", answerLen: "1" }, 
-{ number: 13, clue: "Kemisk symbol för kväve", answerLen: "1" }, 
-{ number: 15, clue: "En av mänsklighetens viktigaste kolonier", answerLen: "5" }, 
-{ number: 17, clue: "Inte bara målare", answerLen: "6" }, 
-{ number: 20, clue: "Har väntat i samma flod sedan dinosaurierna", answerLen: "8" }, 
-{ number: 21, clue: "Farkost ovanför molnen", answerLen: "8" }, 
-{ number: 22, clue: "Matglad storstad i Japan", answerLen: "5" }, 
-{ number: 24, clue: "Utomjordisk robotvakt", answerLen: "4" }, 
-{ number: 25, clue: "Pojken med svans och moln", answerLen: "4" }, 
-{ number: 29, clue: "Tecknad beagle på hundkojan", answerLen: "6" }, 
-{ number: 30, clue: "När ingen riktigt vet vem Vale är", answerLen: "6" }, 
-{ number: 32, clue: "Motsats till sjuk", answerLen: "5" }, 
-{ number: 34, clue: "Svensk vigselstatus eller toxin", answerLen: "4" }, 
-{ number: 38, clue: "Centralbank som följer inflationen i Schweiz", answerLen: "3" }, 
-{ number: 39, clue: "Ser ut som ett utrop med prick", answerLen: "1" }, 
-{ number: 41, clue: "Äldre svensk tjänstebeteckning för en person utan ordinarie tjänst", answerLen: "2" }, 
-{ number: 44, clue: "Rund vokal", answerLen: "1" }, 
+{ number: 1, clue: "Stad i Florida", answerLen: "5" }, 
+{ number: 2, clue: "Förnuft enligt grekerna", answerLen: "5" }, 
+{ number: 3, clue: "Populär med stark sås", answerLen: "5" }, 
+{ number: 4, clue: "Romersk gud för jordbruk", answerLen: "8" }, 
+{ number: 6, clue: "Valuta i Polen", answerLen: "5" }, 
+{ number: 8, clue: "Svampmedel för huden", answerLen: "8" }, 
+{ number: 9, clue: "Planet som roterar på sidan", answerLen: "6" }, 
+{ number: 11, clue: "Fågel med smakrikare kött än kyckling", answerLen: "4" }, 
+{ number: 12, clue: "Blått pigment och batterier", answerLen: "6" }, 
+{ number: 15, clue: "Stad med Taj Mahal", answerLen: "4" }, 
+{ number: 18, clue: "Inte direkt goth", answerLen: "4" }, 
+{ number: 22, clue: "Vardagsrumsapparat", answerLen: "2" }, 
+{ number: 23, clue: "3, om man lyssnar på enginjörer", answerLen: "2" }, 
+{ number: 24, clue: "Hamlets stora fråga kretsar ___ existensen", answerLen: "2" }, 
+{ number: 27, clue: "Svenska alfabetets första bokstav", answerLen: "1" }, 
 ],
         ai_gen_clues: [
-{ key: "MEF", clue: "Spirometrimått för luftflödet vid forcerad utandning", confidence: "81" }, 
-{ key: "RT", clue: "Rysk internationell tv-kanal, tidigare känd under namnet Russia Today.", confidence: "80" }, 
-{ key: "I", clue: "Versal som kan stå för jaget på engelska.", confidence: "76" }, 
-{ key: "AEK", clue: "Grekiskt lag med en dubbelhövdad örn på klubbmärket", confidence: "83" }, 
-{ key: "EO", clue: "Äldre svensk tjänstebeteckning för en person utan ordinarie tjänst", confidence: "80" }, 
-{ key: "COOSYF", clue: "Fiktiv beteckning på en okänd signal från rymden", confidence: "49" }, 
-{ key: "HKKNGYGKS", clue: "Påhittat signalord från en främmande civilisation", confidence: "61" }, 
-{ key: "SNB", clue: "Centralbank som följer inflationen i Schweiz", confidence: "74" }, 
-{ key: "OUOPVIAT", clue: "Märkligt lösenord på en utomjordisk dator i en tänkt film", confidence: "50" }, 
-{ key: "I", clue: "Pronomen som motsvarar ”ni” i äldre svenskt tilltal", confidence: "74" }, 
-{ key: "NU", clue: "Marty McFlys motsats till framtiden när han talar om sin egen tid", confidence: "74" }, 
-{ key: "OLAF", clue: "Greve som förföljer Baudelaire-barnen i Lemony Snickets böcker", confidence: "86" }, 
-{ key: "YNE", clue: "Engelsk ändelse i namnet på kolväten med trippelbindning", confidence: "79" }, 
-{ key: "ULA", clue: "Rob Schneiders rollfigur i filmen 50 First Dates", confidence: "87" }, 
-{ key: "ST", clue: "Kortnamn av två hopskrivna ord för rymdserien med kapten Kirk", confidence: "85" }, 
+{ key: "OA", clue: "DC-värld som fungerar som bas för de gröna lyktbärarna", confidence: "81" }, 
+{ key: "OA", clue: "Väktarnas hemvärld i DC:s kosmiska serier", confidence: "81" }, 
+{ key: "BN", clue: "Formeln för kubiskt bornitrid, ett slipmedel som används i skärverktyg.", confidence: "81" }, 
+{ key: "OU", clue: "Utan accent betyder det «eller» på franska; med grav accent frågar det «var?».", confidence: "83" }, 
+{ key: "UMOOGU", clue: "Nigerianskt ortnamn med rötter i igbokulturen", confidence: "66" }, 
+{ key: "ML", clue: "AI-metod där datorn hittar mönster genom exempel; ofta benämnd med en engelsk term", confidence: "85" }, 
+{ key: "IOZIA", clue: "Italienskt släktnamn, snarare än ett vanligt svenskt ord", confidence: "63" }, 
+{ key: "AGLNT", clue: "HP:s tidigare mätinstrumentverksamhet, i vokallös namnform", confidence: "76" }, 
+{ key: "TPU", clue: "Materialet i många mjuka och böjliga 3D-printade prylar", confidence: "82" }, 
+{ key: "VS", clue: "I ett fightingspel ställs Ryu och Ken mot varandra med denna markör", confidence: "80" }, 
+{ key: "JSRM", clue: "Organisation för reproduktionsmedicin i Japan, med en fyrbokstavsförkortning", confidence: "74" }, 
+{ key: "AYO", clue: "Förnamn på komikern och skådespelaren Edebiri.", confidence: "81" }, 
 ]
     };
 
@@ -501,7 +474,7 @@ verticalClues: [
 // Build the grid
 // ------------------------------
 const grid = document.getElementById("grid");
-grid.style.setProperty("--cols", 14);
+grid.style.setProperty("--cols", 12);
 
 for (let r = 0; r < crossword.rows; r++) {
     for (let c = 0; c < crossword.cols; c++) {
@@ -672,7 +645,7 @@ document.getElementById("validateBtn").addEventListener("click", () => {
         //todo: add some kind of celebration?
 
         const storage = loadStorageSet();
-        storage.add("2026-12-12");
+        storage.add("2026-12-13");
         saveStorageSet(storage);
     }
 });
