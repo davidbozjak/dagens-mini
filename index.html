@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Daily SE Mini Saturday, 2026-12-26</title>
+    <title>Daily SE Mini Sunday, 2026-12-27</title>
 
     <style>
     :root {
@@ -345,7 +345,7 @@
 </head>
 <body>
 
-<h2>Daily SE Mini Saturday, 2026-12-26</h2>
+<h2>Daily SE Mini Sunday, 2026-12-27</h2>
 
 <div id="grid"></div>
 
@@ -396,100 +396,74 @@ const isAdmin =
 // Crossword Data Structure
 // ------------------------------
     const crossword = {
-        	cols: 14, 
-	rows: 14, 
+        	cols: 12, 
+	rows: 12, 
 solution: [ 
-		[null, "1", null, null, "2", "3", null, "4", "5", "6", "7", "8", null, null, ],
-		["9", "B", "10", "11", "Å", "S", "12", "B", "I", "L", "D", "T", "13", null, ],
-		["14", "Ä", "N", "15", "16", "O", "N", "Y", "X", "17", "A", "D", "H", null, ],
-		[null, "R", "E", "J", "T", "K", "Ä", "18", "G", "O", "K", "U", null, null, ],
-		["19", "S", "P", "Ä", "R", "R", "S", "K", "A", "F", "T", "20", "21", null, ],
-		[null, "22", "A", "R", "E", "A", "A", "R", "23", "F", "A", "N", "G", null, ],
-		[null, "24", "L", "N", "25", "T", "26", "27", "28", "L", "C", "R", "B", null, ],
-		[null, null, null, "29", "30", "E", "C", "J", "31", "I", "O", "32", "33", null, ],
-		[null, null, "34", "V", "A", "S", "35", "A", "36", "N", "R", "A", "Å", null, ],
-		[null, "37", "H", "E", "T", "38", "U", "39", "40", "E", "T", "I", "K", null, ],
-		[null, "41", "O", "N", "W", "A", "R", "D", "42", "43", "44", "O", null, null, ],
-		[null, "45", "A", "U", "46", "L", "A", "S", "T", "B", "I", "L", null, null, ],
-		[null, "47", "A", "S", "H", "48", "N", "O", "O", "S", "H", "I", null, null, ],
-		[null, null, null, null, null, null, null, null, null, null, null, null, null, null, ],
+		[null, null, "1", "2", "3", "4", null, null, null, null, null, null, ],
+		[null, "5", "V", "O", "L", "T", null, null, "6", "7", null, null, ],
+		[null, null, "8", "N", "I", "O", "9", "10", "P", "T", "11", null, ],
+		[null, null, "12", "D", "L", "N", "J", "G", "B", "E", "E", null, ],
+		[null, null, null, "13", "14", "T", "O", "O", "O", "R", "C", null, ],
+		[null, null, "15", "K", "R", "O", "K", "O", "D", "I", "L", null, ],
+		[null, null, "16", "A", "E", "17", "E", "F", "Y", "Y", "I", null, ],
+		[null, "18", "19", "M", "C", "20", "R", "Y", "21", "A", "P", null, ],
+		["22", "B", "B", "23", "E", "R", "24", "25", "26", "K", "S", null, ],
+		["27", "C", "H", "O", "P", "P", "E", "R", "28", "I", "E", null, ],
+		[null, "29", "G", "O", "T", "L", "A", "N", "D", null, null, null, ],
+		[null, null, null, null, null, null, null, null, null, null, null, null, ],
 	],
         horizontalClues: [
-{ number: 9, clue: "Första bokstaven i det svenska alfabetet efter A", answerLen: "1"}, 
-{ number: 11, clue: "Höjdrygg", answerLen: "2"}, 
-{ number: 12, clue: "Statsminister som blev utrikesminister", answerLen: "5"}, 
-{ number: 14, clue: "Jämförelseord efter ”större”.", answerLen: "2"}, 
-{ number: 16, clue: "Planet i Halo", answerLen: "4"}, 
-{ number: 17, clue: "Alkohol dämpar detta hormon, så kroppen gör mer urin.", answerLen: "3"}, 
-{ number: 18, clue: "Starkare än han ser ut", answerLen: "4"}, 
-{ number: 19, clue: "Verktyg för hylsor", answerLen: "10"}, 
-{ number: 22, clue: "Vad man mäter på mark, följt av ett gammalt landmått; orden skrivs ihop", answerLen: "6"}, 
-{ number: 23, clue: "Hagrids stora hund", answerLen: "4"}, 
-{ number: 24, clue: "Förkortning inom matematik för logaritm med bas e", answerLen: "2"}, 
-{ number: 25, clue: "Korsets favoritbokstav", answerLen: "1"}, 
-{ number: 28, clue: "Myndigheten i British Columbia som hanterar licenser för spritservering och cannabis (engelsk förkortning)", answerLen: "4"}, 
-{ number: 30, clue: "Eu:s högsta domstol", answerLen: "3"}, 
-{ number: 31, clue: "Jupiters vulkaniska måne", answerLen: "2"}, 
-{ number: 34, clue: "För bukett", answerLen: "3"}, 
-{ number: 35, clue: "Svenska alfabetets första bokstav", answerLen: "1"}, 
-{ number: 36, clue: "Teckenföljd med två konsonanter före två vokaler", answerLen: "4"}, 
-{ number: 37, clue: "Motsats till kall", answerLen: "3"}, 
-{ number: 38, clue: "Bokstav mellan T och V", answerLen: "1"}, 
-{ number: 40, clue: "Läran om rätt och fel", answerLen: "4"}, 
-{ number: 41, clue: "Bröder på magiskt uppdrag", answerLen: "6"}, 
-{ number: 44, clue: "Rund vokal", answerLen: "1"}, 
-{ number: 45, clue: "Kemiskt tecken för guld", answerLen: "2"}, 
-{ number: 46, clue: "Gods på hjul", answerLen: "7"}, 
-{ number: 47, clue: "Android i första Alien-filmen", answerLen: "3"}, 
-{ number: 48, clue: "Vänsterpartistisk partiledare", answerLen: "6"}, 
+{ number: 5, clue: "Enhet för elektrisk spänning", answerLen: "4"}, 
+{ number: 8, clue: "Antal rutor i ett tre-gånger-tre rutnät", answerLen: "3"}, 
+{ number: 10, clue: "Initialerna för cirkusmannen som Hugh Jackman gestaltar i The Greatest Showman", answerLen: "2"}, 
+{ number: 12, clue: "Påhittad lösenkod på en mystisk kapsel i en sci-fi-film", answerLen: "8"}, 
+{ number: 14, clue: "En Tolkienvarelse får en engelsk överdriftsmarkör — skriv ihop orden.", answerLen: "6"}, 
+{ number: 15, clue: "Vattenlevande expert på bakhåll", answerLen: "8"}, 
+{ number: 16, clue: "Amerikansk tv-kanal för dokumentärer och realityserier, skriven med ett & i namnet", answerLen: "2"}, 
+{ number: 17, clue: "Egenhändigt myntat namn på en mystisk robot", answerLen: "5"}, 
+{ number: 19, clue: "Hoj i kortform", answerLen: "2"}, 
+{ number: 20, clue: "Dansk småstad vid sjön Julsø", answerLen: "2"}, 
+{ number: 21, clue: "Spelresurs som kan användas för handlingar i vissa rollspel, engelsk förkortning", answerLen: "2"}, 
+{ number: 22, clue: "Avdelning på sjukhuset för nyfödda och mödrar", answerLen: "2"}, 
+{ number: 23, clue: "Objektsform av ni", answerLen: "2"}, 
+{ number: 26, clue: "Amerikansk postförkortning för delstaten där Dorothy bor före färden till Oz", answerLen: "2"}, 
+{ number: 27, clue: "Robot i Star Wars Rebels", answerLen: "7"}, 
+{ number: 28, clue: "Kortnamn på Microsofts tidigare standardwebbläsare", answerLen: "2"}, 
+{ number: 29, clue: "Där rosor och ruiner samsas", answerLen: "7"}, 
 ],  
 verticalClues: [
-{ number: 1, clue: "Dryck på fredagskvällen", answerLen: "4" }, 
-{ number: 2, clue: "Finns i småland", answerLen: "1" }, 
-{ number: 3, clue: "Visste att han inget visste", answerLen: "8" }, 
-{ number: 4, clue: "Asterix och Obelix försvarar sin galliska hemort", answerLen: "2" }, 
-{ number: 5, clue: "Flygplatskod från Belgaum, återgiven med en extra bokstav av misstag.", answerLen: "4" }, 
-{ number: 6, clue: "Bokstaven efter k", answerLen: "1" }, 
-{ number: 7, clue: "Svampmedel med kortison", answerLen: "9" }, 
-{ number: 8, clue: "Tre bokstäver för bilspelet där Oahu är en öppen spelvärld", answerLen: "3" }, 
-{ number: 10, clue: "Land med Everest", answerLen: "5" }, 
-{ number: 12, clue: "Luktorgan", answerLen: "4" }, 
-{ number: 13, clue: "Gömmer sig i hej", answerLen: "1" }, 
-{ number: 15, clue: "Viktigaste konstruktionsmetallen", answerLen: "4" }, 
-{ number: 16, clue: "Antal sidor på en triangel", answerLen: "3" }, 
-{ number: 17, clue: "Oväntad kontakt med verkligheten", answerLen: "7" }, 
-{ number: 18, clue: "Står efter shoppingrundan", answerLen: "2" }, 
-{ number: 20, clue: "Identifierar rätt rad i listan", answerLen: "2" }, 
-{ number: 21, clue: "Förkortning för gigabyte inom datorminnen", answerLen: "2" }, 
-{ number: 26, clue: "Gillar engelska ord", answerLen: "1" }, 
-{ number: 27, clue: "Motsats till nej", answerLen: "2" }, 
-{ number: 29, clue: "Kärlekens gudinna i romersk mytologi", answerLen: "5" }, 
-{ number: 30, clue: "Trebokstavskoden på bagagetaggen för flyg till Appleton i Wisconsin", answerLen: "3" }, 
-{ number: 32, clue: "Vitlöksstark sås från Medelhavet", answerLen: "5" }, 
-{ number: 33, clue: "Det du tar dig fram i", answerLen: "2" }, 
-{ number: 34, clue: "Läte i en pratbubbla från en hoande figur", answerLen: "4" }, 
-{ number: 35, clue: "Bränsle i kärnkraftverk", answerLen: "4" }, 
-{ number: 38, clue: "Träd med långa hängande grenar och mjuka blad", answerLen: "2" }, 
-{ number: 39, clue: "Motownstadens klassiska orkester, med engelskt kortnamn", answerLen: "3" }, 
-{ number: 42, clue: "Japansk partikel som kan betyda ”och” mellan substantiv", answerLen: "2" }, 
-{ number: 43, clue: "Brittisk standardmärkning som ofta står före ett nummer i tekniska dokument", answerLen: "2" }, 
-{ number: 44, clue: "Tillverkaren bakom terrängbilen Scout från 1960-talet", answerLen: "2" }, 
-{ number: 46, clue: "Termodynamikens vanliga beteckning för entalpi.", answerLen: "1" }, 
+{ number: 1, clue: "Halva w", answerLen: "1" }, 
+{ number: 2, clue: "Motsats till god", answerLen: "3" }, 
+{ number: 3, clue: "Förled i rapparen Wayne Carters artistnamn", answerLen: "3" }, 
+{ number: 4, clue: "Silverryttarens trogne vän", answerLen: "5" }, 
+{ number: 6, clue: "Robot i Portal", answerLen: "5" }, 
+{ number: 7, clue: "Söt japansk grillsås", answerLen: "8" }, 
+{ number: 9, clue: "Skurk med skrattproblem", answerLen: "5" }, 
+{ number: 10, clue: "Hund med ovanligt avslappnat kroppsspråk", answerLen: "5" }, 
+{ number: 11, clue: "Utvecklingsmiljö från Java-eran", answerLen: "7" }, 
+{ number: 13, clue: "Reder ut hår", answerLen: "3" }, 
+{ number: 14, clue: "Inte bara medicin", answerLen: "6" }, 
+{ number: 18, clue: "I engelska historieböcker står denna markering efter ett årtal före Kristus", answerLen: "2" }, 
+{ number: 19, clue: "Ägarbolag bakom nätbutikerna Bygghemma och Furniturebox", answerLen: "3" }, 
+{ number: 20, clue: "Internationell trebokstavsbeteckning för ligan där Zenit och Spartak spelar", answerLen: "3" }, 
+{ number: 23, clue: "Minimalistisk textsmiley med bara ett par ögon", answerLen: "2" }, 
+{ number: 24, clue: "Stor spel förlag", answerLen: "2" }, 
+{ number: 25, clue: "Kemisk symbol för grundämnet radon", answerLen: "2" }, 
+{ number: 28, clue: "Kommer efter c", answerLen: "1" }, 
 ],
         ai_gen_clues: [
-{ key: "AREAAR", clue: "Vad man mäter på mark, följt av ett gammalt landmått; orden skrivs ihop", confidence: "65" }, 
-{ key: "HOAA", clue: "Läte i en pratbubbla från en hoande figur", confidence: "62" }, 
-{ key: "ATW", clue: "Trebokstavskoden på bagagetaggen för flyg till Appleton i Wisconsin", confidence: "78" }, 
-{ key: "H", clue: "Termodynamikens vanliga beteckning för entalpi.", confidence: "82" }, 
-{ key: "BY", clue: "Asterix och Obelix försvarar sin galliska hemort", confidence: "83" }, 
-{ key: "DSO", clue: "Motownstadens klassiska orkester, med engelskt kortnamn", confidence: "81" }, 
-{ key: "IXGA", clue: "Flygplatskod från Belgaum, återgiven med en extra bokstav av misstag.", confidence: "70" }, 
-{ key: "LCRB", clue: "Myndigheten i British Columbia som hanterar licenser för spritservering och cannabis (engelsk förkortning)", confidence: "81" }, 
-{ key: "NRAÅ", clue: "Teckenföljd med två konsonanter före två vokaler", confidence: "51" }, 
-{ key: "TO", clue: "Japansk partikel som kan betyda ”och” mellan substantiv", confidence: "80" }, 
-{ key: "BS", clue: "Brittisk standardmärkning som ofta står före ett nummer i tekniska dokument", confidence: "83" }, 
-{ key: "IH", clue: "Tillverkaren bakom terrängbilen Scout från 1960-talet", confidence: "80" }, 
-{ key: "TDU", clue: "Tre bokstäver för bilspelet där Oahu är en öppen spelvärld", confidence: "85" }, 
+{ key: "DLNJGBEE", clue: "Påhittad lösenkod på en mystisk kapsel i en sci-fi-film", confidence: "52" }, 
+{ key: "AE", clue: "Amerikansk tv-kanal för dokumentärer och realityserier, skriven med ett & i namnet", confidence: "82" }, 
+{ key: "BHG", clue: "Ägarbolag bakom nätbutikerna Bygghemma och Furniturebox", confidence: "83" }, 
+{ key: "OO", clue: "Minimalistisk textsmiley med bara ett par ögon", confidence: "80" }, 
+{ key: "TOOORC", clue: "En Tolkienvarelse får en engelsk överdriftsmarkör — skriv ihop orden.", confidence: "80" }, 
+{ key: "EFYYI", clue: "Egenhändigt myntat namn på en mystisk robot", confidence: "49" }, 
+{ key: "RY", clue: "Dansk småstad vid sjön Julsø", confidence: "82" }, 
+{ key: "RPL", clue: "Internationell trebokstavsbeteckning för ligan där Zenit och Spartak spelar", confidence: "82" }, 
+{ key: "PT", clue: "Initialerna för cirkusmannen som Hugh Jackman gestaltar i The Greatest Showman", confidence: "82" }, 
+{ key: "AP", clue: "Spelresurs som kan användas för handlingar i vissa rollspel, engelsk förkortning", confidence: "79" }, 
+{ key: "KS", clue: "Amerikansk postförkortning för delstaten där Dorothy bor före färden till Oz", confidence: "89" }, 
+{ key: "IE", clue: "Kortnamn på Microsofts tidigare standardwebbläsare", confidence: "80" }, 
 ]
     };
 
@@ -499,7 +473,7 @@ verticalClues: [
 // Build the grid
 // ------------------------------
 const grid = document.getElementById("grid");
-grid.style.setProperty("--cols", 14);
+grid.style.setProperty("--cols", 12);
 
 for (let r = 0; r < crossword.rows; r++) {
     for (let c = 0; c < crossword.cols; c++) {
@@ -670,7 +644,7 @@ document.getElementById("validateBtn").addEventListener("click", () => {
         //todo: add some kind of celebration?
 
         const storage = loadStorageSet();
-        storage.add("2026-12-26");
+        storage.add("2026-12-27");
         saveStorageSet(storage);
     }
 });
