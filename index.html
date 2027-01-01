@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Daily SE Mini Friday, 2027-01-01</title>
+    <title>Daily SE Mini Saturday, 2027-01-02</title>
 
     <style>
     :root {
@@ -345,7 +345,7 @@
 </head>
 <body>
 
-<h2>Daily SE Mini Friday, 2027-01-01</h2>
+<h2>Daily SE Mini Saturday, 2027-01-02</h2>
 
 <div id="grid"></div>
 
@@ -396,82 +396,93 @@ const isAdmin =
 // Crossword Data Structure
 // ------------------------------
     const crossword = {
-        	cols: 12, 
-	rows: 12, 
+        	cols: 14, 
+	rows: 14, 
 solution: [ 
-		[null, "1", "2", null, "3", "4", "5", "6", "7", "8", null, null, ],
-		["9", "E", "A", "10", "M", "O", "N", "I", "S", "M", null, null, ],
-		["11", "U", "R", "12", "E", "K", "O", "13", "T", "V", "14", null, ],
-		["15", "C", "16", "P", "R", "I", "S", "17", "E", "18", "B", null, ],
-		["19", "L", "20", "U", "B", "Å", "T", "21", "A", "E", "U", null, ],
-		["22", "I", "B", "23", "24", "D", "R", "25", "M", "A", "L", null, ],
-		["26", "D", "R", "O", "P", "B", "O", "X", "27", "S", "M", null, ],
-		[null, "28", "O", "J", "U", "29", "M", "U", "M", "L", "A", null, ],
-		[null, "30", "M", "D", "A", "31", "O", "32", "A", "E", null, null, ],
-		[null, null, "33", "Å", "R", null, "34", "W", "J", "Y", null, null, ],
-		[null, null, null, null, null, null, "35", "U", "A", null, null, null, ],
-		[null, null, null, null, null, null, null, null, null, null, null, null, ],
+		[null, null, null, null, "1", null, null, "2", "3", "4", null, "5", "6", null, ],
+		[null, null, "7", "8", "E", "9", "10", "E", "K", "A", "11", "C", "M", null, ],
+		[null, "12", "G", "E", "L", "E", "S", "V", "A", "M", "P", "13", "A", null, ],
+		[null, "14", "W", "V", "15", "N", "T", "E", "T", "Y", "U", "16", "C", null, ],
+		["17", "S", "18", "E", "M", "T", "O", "19", "T", "20", "T", "P", "K", null, ],
+		["21", "N", "22", "N", "A", "R", "R", null, "23", "C", "T", "E", "A", null, ],
+		["24", "A", "S", "T", "R", "O", null, "25", "T", "H", "A", "R", "P", null, ],
+		["26", "P", "E", "U", "T", "P", null, "27", "O", "I", "N", "A", "Ä", null, ],
+		["28", "E", "X", "E", "I", "I", null, "R", "G", "L", "E", "L", "R", null, ],
+		[null, "29", "T", "L", "N", "30", "31", "O", "O", "E", "S", "B", null, null, ],
+		[null, "32", "O", "L", "E", "D", "33", "B", "34", "35", "C", "I", null, null, ],
+		[null, "36", "N", "T", "Z", "A", "37", "B", "U", "S", "A", "N", null, null, ],
+		[null, null, null, null, "38", "G", "39", "Y", "P", "R", null, null, null, null, ],
+		[null, null, null, null, null, null, null, null, null, null, null, null, null, null, ],
 	],
         horizontalClues: [
-{ number: 9, clue: "Stor spel förlag", answerLen: "2"}, 
-{ number: 10, clue: "Allt består av samma sak", answerLen: "6"}, 
-{ number: 11, clue: "Kan tiden", answerLen: "2"}, 
-{ number: 12, clue: "Reflekterat ljud", answerLen: "3"}, 
-{ number: 13, clue: "Bildskärm i vardagsrum", answerLen: "2"}, 
-{ number: 15, clue: "Vanlig i engelsk stavning", answerLen: "1"}, 
-{ number: 16, clue: "Kostnad", answerLen: "4"}, 
-{ number: 17, clue: "Sveriges vanligaste vokal", answerLen: "1"}, 
-{ number: 18, clue: "Kommer efter a", answerLen: "1"}, 
-{ number: 19, clue: "Finns mitt i ölglas", answerLen: "1"}, 
-{ number: 20, clue: "Farkost som föredrar undervattensläge", answerLen: "4"}, 
-{ number: 21, clue: "Australiskt lärarfack, känt under sin engelska initialförkortning", answerLen: "3"}, 
-{ number: 22, clue: "Organisationen som Jan Guillou och Peter Bratt avslöjade i början av 1970-talet", answerLen: "2"}, 
-{ number: 24, clue: "Så förkortas doktor ofta i en titel", answerLen: "2"}, 
-{ number: 25, clue: "Sci-fi kapten i Firefly", answerLen: "3"}, 
-{ number: 26, clue: "Mapp som råkar ligga på internet", answerLen: "7"}, 
-{ number: 27, clue: "Kemiskt tecken för grundämnet samarium", answerLen: "2"}, 
-{ number: 28, clue: "Lokalt förvaltningsområde i Benue, Nigeria", answerLen: "3"}, 
-{ number: 29, clue: "Prata för den egna tröjan", answerLen: "5"}, 
-{ number: 30, clue: "Kanadensiskt rymdföretag bakom robotarmen Canadarm.", answerLen: "3"}, 
-{ number: 31, clue: "Rund vokal", answerLen: "1"}, 
-{ number: 32, clue: "Klassisk latinsk diftong, ofta uttalad som ett e-ljud", answerLen: "2"}, 
-{ number: 33, clue: "Bilbos ålder vid den berömda festen i Fylke: 111 sådana", answerLen: "2"}, 
-{ number: 34, clue: "Tre bokstäver som identifierade en tidig radiostation i New York", answerLen: "3"}, 
-{ number: 35, clue: "Ukrainas landsdomän på internet", answerLen: "2"}, 
+{ number: 8, clue: "Sveriges vanligaste vokal", answerLen: "1"}, 
+{ number: 10, clue: "Roddbåt", answerLen: "3"}, 
+{ number: 11, clue: "Favoritmått hos möbelsnickare", answerLen: "2"}, 
+{ number: 12, clue: "Svamp med ovanlig konsistens", answerLen: "9"}, 
+{ number: 13, clue: "Först ut i alfabetet", answerLen: "1"}, 
+{ number: 14, clue: "Amerikansk delstatskod för platsen som John Denver kallade ”Almost Heaven”", answerLen: "2"}, 
+{ number: 15, clue: "Påhittat namn på en utomjordisk pilot i en rymdsaga", answerLen: "6"}, 
+{ number: 16, clue: "Vanlig i engelsk stavning", answerLen: "1"}, 
+{ number: 17, clue: "Ormlik bokstav", answerLen: "1"}, 
+{ number: 18, clue: "Beräkningsmetod för elektroniska strukturer i materialfysik, byggd på muffin-tin-orbitaler", answerLen: "4"}, 
+{ number: 19, clue: "Korsets favoritbokstav", answerLen: "1"}, 
+{ number: 20, clue: "Spelledarens mardröm: hela sällskapet faller i strid (engelsk initialförkortning)", answerLen: "3"}, 
+{ number: 21, clue: "Kemisk symbol för kväve", answerLen: "1"}, 
+{ number: 22, clue: "Shakespeares kung Lear hade en sådan följeslagare", answerLen: "4"}, 
+{ number: 23, clue: "Lagen som ofta kallas Sonny Bono-lagen", answerLen: "4"}, 
+{ number: 24, clue: "Familjen Jetsons hund", answerLen: "5"}, 
+{ number: 25, clue: "Kartlade havsbottnen", answerLen: "5"}, 
+{ number: 26, clue: "Franskans ord för ”kan” följt av P; hopskrivet som en teckenföljd.", answerLen: "5"}, 
+{ number: 27, clue: "Finskans ord för bagge, med sista bokstaven utbytt mot en svensk vokal", answerLen: "5"}, 
+{ number: 28, clue: "En körbar Windows-fil med en romersk tvåa som versionsmärke, skrivet i ett.", answerLen: "5"}, 
+{ number: 29, clue: "IATA-beteckning för Hyères flygplats i Provence", answerLen: "3"}, 
+{ number: 31, clue: "Engelsk fackterm för en företagsbuss byggd kring objektorientering", answerLen: "5"}, 
+{ number: 32, clue: "En modern typ av skärmteknik som ofta används i smartphones och TV-apparater", answerLen: "4"}, 
+{ number: 33, clue: "Kommer efter a", answerLen: "1"}, 
+{ number: 35, clue: "Tvåbokstavskoden för landet med Yamoussoukro som huvudstad", answerLen: "2"}, 
+{ number: 36, clue: "Fyrbokstavskod som skulle kunna stå på en hemlig agentmapp i en thriller", answerLen: "4"}, 
+{ number: 37, clue: "Samma energi, annan frisyr", answerLen: "5"}, 
+{ number: 38, clue: "Bokstaven efter f", answerLen: "1"}, 
+{ number: 39, clue: "IATA-koden för flygplatsen på ön utanför Prince Rupert", answerLen: "3"}, 
 ],  
 verticalClues: [
-{ number: 1, clue: "Geometrins fader", answerLen: "6" }, 
-{ number: 2, clue: "Tekniken som låter Pokémon synas i mobilens kameravy", answerLen: "2" }, 
-{ number: 3, clue: "Rubybaserat webbramverk som slogs samman med Rails 3.", answerLen: "4" }, 
-{ number: 4, clue: "Mystisk etikett på en apparat i en påhittad framtidsvärld", answerLen: "6" }, 
-{ number: 5, clue: "Fraktskepp i Alien", answerLen: "8" }, 
-{ number: 6, clue: "Ser ut som ett utrop med prick", answerLen: "1" }, 
-{ number: 7, clue: "Där reor är farligare än fiender", answerLen: "5" }, 
-{ number: 8, clue: "I internationella fartygslistor kan denna engelska beteckning stå före namnet på ett motorfartyg.", answerLen: "2" }, 
-{ number: 12, clue: "Plast med både skumgummi och konstläder som vanliga användningar", answerLen: "2" }, 
-{ number: 14, clue: "Capsule corps framtida stjärna", answerLen: "5" }, 
-{ number: 18, clue: "Nasa-forskare inom raketteknik", answerLen: "6" }, 
-{ number: 20, clue: "Flytande halogen", answerLen: "4" }, 
-{ number: 23, clue: "Oj med lite mer konsekvenser", answerLen: "4" }, 
-{ number: 24, clue: "Flygande vän till Yamcha", answerLen: "4" }, 
-{ number: 25, clue: "Marvelskurken Wenwus kinesiska efternamn", answerLen: "2" }, 
-{ number: 27, clue: "Vanligt svenskt kvinnligt namn", answerLen: "4" }, 
-{ number: 32, clue: "Kinesisk-amerikansk fysiker", answerLen: "2" }, 
+{ number: 1, clue: "Kraften som får lampan att lysa", answerLen: "2" }, 
+{ number: 2, clue: "Vit flygande robot på växtjakt", answerLen: "3" }, 
+{ number: 3, clue: "Härskar över hemmet", answerLen: "4" }, 
+{ number: 4, clue: "Student med ovanligt rika föräldrar", answerLen: "3" }, 
+{ number: 5, clue: "Gillar engelska ord", answerLen: "1" }, 
+{ number: 6, clue: "Krånglig teknisk pryl", answerLen: "8" }, 
+{ number: 7, clue: "Trivs bäst med brott och viltkött", answerLen: "2" }, 
+{ number: 8, clue: "Inte särskilt spännande", answerLen: "10" }, 
+{ number: 9, clue: "Mått på oordning", answerLen: "7" }, 
+{ number: 10, clue: "Svår att missa", answerLen: "4" }, 
+{ number: 11, clue: "Italiensk sås med kapris", answerLen: "10" }, 
+{ number: 14, clue: "Dubbelagent på Hogwarts", answerLen: "5" }, 
+{ number: 15, clue: "Pilot på lång omväg hem", answerLen: "8" }, 
+{ number: 16, clue: "Statsminister under andra världskriget", answerLen: "8" }, 
+{ number: 20, clue: "Långsmalt sydamerikanskt land", answerLen: "5" }, 
+{ number: 22, clue: "Antal rutor på en fyra-gånger-fyra spelplan", answerLen: "6" }, 
+{ number: 23, clue: "Västafrikanskt land", answerLen: "4" }, 
+{ number: 27, clue: "Robot från Förbjudna planeten", answerLen: "5" }, 
+{ number: 30, clue: "Motsats till natt", answerLen: "3" }, 
+{ number: 34, clue: "Huslyft med helium", answerLen: "2" }, 
+{ number: 35, clue: "Statlig radio", answerLen: "2" }, 
 ],
         ai_gen_clues: [
-{ key: "IB", clue: "Organisationen som Jan Guillou och Peter Bratt avslöjade i början av 1970-talet", confidence: "84" }, 
-{ key: "OJU", clue: "Lokalt förvaltningsområde i Benue, Nigeria", confidence: "75" }, 
-{ key: "MDA", clue: "Kanadensiskt rymdföretag bakom robotarmen Canadarm.", confidence: "86" }, 
-{ key: "ÅR", clue: "Bilbos ålder vid den berömda festen i Fylke: 111 sådana", confidence: "87" }, 
-{ key: "PU", clue: "Plast med både skumgummi och konstläder som vanliga användningar", confidence: "80" }, 
-{ key: "MERB", clue: "Rubybaserat webbramverk som slogs samman med Rails 3.", confidence: "81" }, 
-{ key: "OKIÅDB", clue: "Mystisk etikett på en apparat i en påhittad framtidsvärld", confidence: "41" }, 
-{ key: "WJY", clue: "Tre bokstäver som identifierade en tidig radiostation i New York", confidence: "76" }, 
-{ key: "AEU", clue: "Australiskt lärarfack, känt under sin engelska initialförkortning", confidence: "81" }, 
-{ key: "XU", clue: "Marvelskurken Wenwus kinesiska efternamn", confidence: "88" }, 
-{ key: "AE", clue: "Klassisk latinsk diftong, ofta uttalad som ett e-ljud", confidence: "74" }, 
-{ key: "SM", clue: "Kemiskt tecken för grundämnet samarium", confidence: "81" }, 
-{ key: "MV", clue: "I internationella fartygslistor kan denna engelska beteckning stå före namnet på ett motorfartyg.", confidence: "79" }, 
+{ key: "PEUTP", clue: "Franskans ord för ”kan” följt av P; hopskrivet som en teckenföljd.", confidence: "56" }, 
+{ key: "EXEII", clue: "En körbar Windows-fil med en romersk tvåa som versionsmärke, skrivet i ett.", confidence: "76" }, 
+{ key: "WV", clue: "Amerikansk delstatskod för platsen som John Denver kallade ”Almost Heaven”", confidence: "85" }, 
+{ key: "TLN", clue: "IATA-beteckning för Hyères flygplats i Provence", confidence: "75" }, 
+{ key: "NTZA", clue: "Fyrbokstavskod som skulle kunna stå på en hemlig agentmapp i en thriller", confidence: "53" }, 
+{ key: "EMTO", clue: "Beräkningsmetod för elektroniska strukturer i materialfysik, byggd på muffin-tin-orbitaler", confidence: "72" }, 
+{ key: "NARR", clue: "Shakespeares kung Lear hade en sådan följeslagare", confidence: "80" }, 
+{ key: "NTETYU", clue: "Påhittat namn på en utomjordisk pilot i en rymdsaga", confidence: "52" }, 
+{ key: "OOESB", clue: "Engelsk fackterm för en företagsbuss byggd kring objektorientering", confidence: "57" }, 
+{ key: "YPR", clue: "IATA-koden för flygplatsen på ön utanför Prince Rupert", confidence: "82" }, 
+{ key: "OINAÄ", clue: "Finskans ord för bagge, med sista bokstaven utbytt mot en svensk vokal", confidence: "78" }, 
+{ key: "CTEA", clue: "Lagen som ofta kallas Sonny Bono-lagen", confidence: "87" }, 
+{ key: "TPK", clue: "Spelledarens mardröm: hela sällskapet faller i strid (engelsk initialförkortning)", confidence: "82" }, 
+{ key: "CI", clue: "Tvåbokstavskoden för landet med Yamoussoukro som huvudstad", confidence: "78" }, 
 ]
     };
 
@@ -481,7 +492,7 @@ verticalClues: [
 // Build the grid
 // ------------------------------
 const grid = document.getElementById("grid");
-grid.style.setProperty("--cols", 12);
+grid.style.setProperty("--cols", 14);
 
 for (let r = 0; r < crossword.rows; r++) {
     for (let c = 0; c < crossword.cols; c++) {
@@ -652,7 +663,7 @@ document.getElementById("validateBtn").addEventListener("click", () => {
         //todo: add some kind of celebration?
 
         const storage = loadStorageSet();
-        storage.add("2027-01-01");
+        storage.add("2027-01-02");
         saveStorageSet(storage);
     }
 });
